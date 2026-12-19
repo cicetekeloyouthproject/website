@@ -60,6 +60,12 @@
         "support": "Founded the project in 1997 and funds the centres, with volunteers from Italy and the Dai cistai fundraising campaign."
       },
       {
+        "name": "Noi con l'Africa APS",
+        "logo": "/media/logos/noi-con-l-africa.jpg",
+        "link": "https://www.facebook.com/p/Noi-con-lAfrica-APS-100087245611766/",
+        "support": "An association in Grizzana Morandi, Italy, closely linked to the Pope John XXIII Community. It sends funds from Italy for the project, and in 2026 it shipped a tractor and a seeder for the farm."
+      },
+      {
         "name": "Slums Dunk",
         "logo": "/media/logos/slums-dunk.png",
         "link": "",
@@ -76,18 +82,6 @@
         "logo": "/media/logos/zas.png",
         "link": "https://zamsisters.org",
         "support": "Supports the Family Section's work to bring children back to their families, through its child reintegration programme."
-      },
-      {
-        "name": "Gruppo Famiglie di Bentivoglio",
-        "logo": "",
-        "link": "",
-        "support": "Together with Noi con l'Africa APS, gave the farm the tractor and seeder that grow maize for the canteens."
-      },
-      {
-        "name": "Noi con l'Africa APS",
-        "logo": "",
-        "link": "https://www.facebook.com/p/Noi-con-lAfrica-APS-100087245611766/",
-        "support": "Together with Gruppo Famiglie di Bentivoglio, gave the farm a tractor and a seeder, shipped in a container in 2026."
       }
     ]
   },
