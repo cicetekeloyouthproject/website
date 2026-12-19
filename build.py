@@ -54,8 +54,8 @@ def photo(path):
         srcset.append((f"/img/{name}", cw))
     largest = srcset[-1]
     info = {
-        "src": largest[0],
-        "srcset": ", ".join(f"{u} {w}w" for u, w in srcset),
+        "src": largest[0].lstrip("/"),
+        "srcset": ", ".join(f"{u.lstrip('/')} {w}w" for u, w in srcset),
         "width": largest[1],
         "height": round(im.height * largest[1] / im.width),
     }
@@ -78,7 +78,8 @@ def main():
     settings = load("settings.json")
     for content_file, template, out_file in PAGES:
         page = load(content_file)
-        html = env.get_template(template).render(site=settings, page=page, path="/" + out_file.replace("index.html", ""))
+        root = "../" * out_file.count("/")
+        html = env.get_template(template).render(site=settings, page=page, root=root, path="/" + out_file.replace("index.html", ""))
         target = OUT / out_file
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text(html, encoding="utf-8")

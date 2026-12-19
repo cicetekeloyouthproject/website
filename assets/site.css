@@ -1,8 +1,8 @@
 /* Cicetekelo website. Colours and type follow the CYP design system. */
-@font-face{font-family:"Ubuntu";src:url(/assets/fonts/ubuntu-500.woff2) format("woff2");font-weight:500;font-display:swap}
-@font-face{font-family:"Ubuntu";src:url(/assets/fonts/ubuntu-700.woff2) format("woff2");font-weight:700;font-display:swap}
-@font-face{font-family:"Open Sans";src:url(/assets/fonts/open-sans-var.woff2) format("woff2");font-weight:300 800;font-display:swap}
-@font-face{font-family:"Open Sans";src:url(/assets/fonts/open-sans-italic.woff2) format("woff2");font-weight:400 600;font-style:italic;font-display:swap}
+@font-face{font-family:"Ubuntu";src:url(fonts/ubuntu-500.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Ubuntu";src:url(fonts/ubuntu-700.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Open Sans";src:url(fonts/open-sans-var.woff2) format("woff2");font-weight:300 800;font-display:swap}
+@font-face{font-family:"Open Sans";src:url(fonts/open-sans-italic.woff2) format("woff2");font-weight:400 600;font-style:italic;font-display:swap}
 
 :root{
   --red-bright:#e1011b; --red:#b80f1e; --red-deep:#6e0912;

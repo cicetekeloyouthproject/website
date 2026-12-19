@@ -2,7 +2,7 @@
 {% macro img(path, alt, sizes, cls="", eager=False) -%}
 {% set p = photo(path) %}<img class="{{ cls }}" src="{{ p.src }}" srcset="{{ p.srcset }}" sizes="{{ sizes }}" width="{{ p.width }}" height="{{ p.height }}" alt="{{ alt }}"{% if not eager %} loading="lazy"{% endif %} decoding="async">
 {%- endmacro %}
-{% block og_image %}{% set p = photo(page.hero.photo) %}<meta property="og:image" content="https://cicetekelo.org{{ p.src }}">{% endblock %}
+{% block og_image %}{% set p = photo(page.hero.photo) %}<meta property="og:image" content="https://cicetekelo.org/{{ p.src }}">{% endblock %}
 {% block main %}
 <section class="hero">
   {{ img(page.hero.photo, page.hero.photo_alt, "100vw", "hero__photo", True) }}
@@ -11,7 +11,7 @@
     <h1>{{ page.hero.heading }}</h1>
     <p class="hero__text">{{ page.hero.text }}</p>
     <div class="actions">
-      <a class="btn btn--light" href="/donate/">Donate</a>
+      <a class="btn btn--light" href="{{ root }}donate/index.html">Donate</a>
       <a class="btn btn--ghost" href="#path">Follow the path</a>
     </div>
   </div>
@@ -88,7 +88,7 @@
     <h2 id="give-h">Your gift pays for food, school and a bed in Ndola.</h2>
     <div class="actions">
       <a class="btn btn--light" href="{{ site.donate_url }}">Give on Dai cistai</a>
-      <a class="btn btn--ghost" href="/donate/#bank">Bank transfer</a>
+      <a class="btn btn--ghost" href="{{ root }}donate/index.html#bank">Bank transfer</a>
     </div>
   </div>
 </section>
