@@ -1,0 +1,92 @@
+"""Build the Cicetekelo website into _site/.
+
+Content lives in content/*.json (edited by people through the editor at /admin).
+Photos live in media/ at full size; this script makes the smaller copies.
+Templates live in templates/ (Jinja2). Styles and fonts live in assets/.
+
+Run:  pip install -r requirements.txt && python build.py
+Then open _site/index.html, or serve it:  python -m http.server -d _site
+"""
+import json
+import shutil
+from pathlib import Path
+
+from jinja2 import Environment, FileSystemLoader, select_autoescape
+from PIL import Image, ImageOps
+
+ROOT = Path(__file__).parent
+OUT = ROOT / "_site"
+WIDTHS = (640, 1080, 1600)
+
+PAGES = [
+    # (content file, template, output file)
+    ("home.json", "home.html", "index.html"),
+    ("donate.json", "donate.html", "donate/index.html"),
+]
+
+
+def load(name):
+    return json.loads((ROOT / "content" / name).read_text(encoding="utf-8"))
+
+
+made = {}
+
+
+def photo(path):
+    """Turn '/media/x.jpg' into resized copies and return src, srcset, width, height."""
+    if not path:
+        return None
+    if path in made:
+        return made[path]
+    src = ROOT / path.lstrip("/")
+    if not src.exists():
+        raise SystemExit(f"Photo not found: {path}. Check the file name in the content.")
+    im = ImageOps.exif_transpose(Image.open(src)).convert("RGB")
+    stem = src.stem
+    dest = OUT / "img"
+    dest.mkdir(parents=True, exist_ok=True)
+    srcset = []
+    widths = sorted({min(w, im.width) for w in WIDTHS})
+    for cw in widths:
+        copy = im if cw == im.width else im.resize((cw, round(im.height * cw / im.width)), Image.LANCZOS)
+        name = f"{stem}-{cw}.jpg"
+        copy.save(dest / name, quality=80, optimize=True, progressive=True)
+        srcset.append((f"/img/{name}", cw))
+    largest = srcset[-1]
+    info = {
+        "src": largest[0].lstrip("/"),
+        "srcset": ", ".join(f"{u.lstrip('/')} {w}w" for u, w in srcset),
+        "width": largest[1],
+        "height": round(im.height * largest[1] / im.width),
+    }
+    made[path] = info
+    return info
+
+
+def main():
+    if OUT.exists():
+        shutil.rmtree(OUT)
+    OUT.mkdir()
+    shutil.copytree(ROOT / "assets", OUT / "assets")
+    shutil.copytree(ROOT / "admin", OUT / "admin")
+    # Full-size photos, so the editor at /admin can show them in its previews.
+    shutil.copytree(ROOT / "media", OUT / "media")
+    for extra in ("CNAME",):
+        if (ROOT / extra).exists():
+            shutil.copy(ROOT / extra, OUT / extra)
+
+    env = Environment(loader=FileSystemLoader(ROOT / "templates"), autoescape=select_autoescape())
+    env.globals["photo"] = photo
+    settings = load("settings.json")
+    for content_file, template, out_file in PAGES:
+        page = load(content_file)
+        root = "../" * out_file.count("/")
+        html = env.get_template(template).render(site=settings, page=page, root=root, path="/" + out_file.replace("index.html", ""))
+        target = OUT / out_file
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_text(html, encoding="utf-8")
+        print("built", out_file)
+
+
+if __name__ == "__main__":
+    main()

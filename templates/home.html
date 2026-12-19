@@ -1,0 +1,95 @@
+{% extends "base.html" %}
+{% macro img(path, alt, sizes, cls="", eager=False) -%}
+{% set p = photo(path) %}<img class="{{ cls }}" src="{{ p.src }}" srcset="{{ p.srcset }}" sizes="{{ sizes }}" width="{{ p.width }}" height="{{ p.height }}" alt="{{ alt }}"{% if not eager %} loading="lazy"{% endif %} decoding="async">
+{%- endmacro %}
+{% block og_image %}{% set p = photo(page.hero.photo) %}<meta property="og:image" content="https://cicetekelo.org/{{ p.src }}">{% endblock %}
+{% block main %}
+<section class="hero">
+  {{ img(page.hero.photo, page.hero.photo_alt, "100vw", "hero__photo", True) }}
+  <div class="hero__panel">
+    <p class="hero__place">{{ site.tagline }}</p>
+    <h1>{{ page.hero.heading }}</h1>
+    <p class="hero__text">{{ page.hero.text }}</p>
+    <div class="actions">
+      <a class="btn btn--light" href="{{ root }}donate/index.html">Donate</a>
+      <a class="btn btn--ghost" href="#path">Follow the path</a>
+    </div>
+  </div>
+</section>
+<div class="chitenge" aria-hidden="true"></div>
+
+<section class="path" id="path" aria-labelledby="path-h">
+  <div class="wrap">
+    <h2 id="path-h">{{ page.path.heading }}</h2>
+    <p class="lead">{{ page.path.intro }}</p>
+  </div>
+  <ol class="path__list wrap">
+    {% for s in page.path.steps %}
+    <li class="step">
+      <span class="step__disc" aria-hidden="true">{{ loop.index }}</span>
+      {{ img(s.photo, s.photo_alt, "(min-width: 900px) 46vw, 88vw", "step__photo") }}
+      <div class="step__body">
+        <h3><span class="visually-hidden">Step {{ loop.index }}: </span>{{ s.title }}</h3>
+        <p class="step__place">{{ s.place }}</p>
+        <p>{{ s.text }}</p>
+      </div>
+    </li>
+    {% endfor %}
+  </ol>
+</section>
+
+<section class="centres" id="centres" aria-labelledby="centres-h">
+  <div class="wrap">
+    <h2 id="centres-h">{{ page.centres.heading }}</h2>
+    <ul class="centres__list">
+      {% for c in page.centres['items'] %}
+      <li class="centre centre--{{ c.colour }}">
+        {{ img(c.photo, c.photo_alt, "(min-width: 900px) 30vw, 88vw", "centre__photo") }}
+        <h3>{{ c.name }}</h3>
+        <p>{{ c.text }}</p>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="split" id="enterprises" aria-labelledby="ent-h">
+  {{ img(page.enterprises.photo, page.enterprises.photo_alt, "(min-width: 900px) 50vw, 100vw", "split__photo") }}
+  <div class="split__body">
+    <h2 id="ent-h">{{ page.enterprises.heading }}</h2>
+    <p>{{ page.enterprises.text }}</p>
+  </div>
+</section>
+
+<section class="story" id="story" aria-label="A story">
+  <figure class="wrap story__inner">
+    <div class="story__text"><p>{{ page.story.quote }}</p></div>
+    <figcaption>{{ page.story.source }}</figcaption>
+    {% if page.story.link %}<a class="story__link" href="{{ page.story.link }}">{{ page.story.link_text }}</a>{% endif %}
+  </figure>
+</section>
+
+<section class="latest" aria-labelledby="latest-h">
+  <div class="wrap">
+    <div class="latest__head">
+      <h2 id="latest-h">{{ page.latest.heading }}</h2>
+      <a href="{{ site.instagram }}">More on Instagram</a>
+    </div>
+    <ul class="latest__grid">
+      {% for p in page.latest.photos %}
+      <li>{{ img(p.photo, p.alt, "(min-width: 900px) 16vw, 45vw", "latest__photo") }}</li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="give" aria-labelledby="give-h">
+  <div class="wrap give__inner">
+    <h2 id="give-h">Every gift pays for meals, school fees and a safe place to sleep for children in Ndola.</h2>
+    <div class="actions">
+      <a class="btn btn--light" href="{{ site.donate_url }}">Give on Dai cistai</a>
+      <a class="btn btn--ghost" href="{{ root }}donate/index.html#bank">Bank transfer</a>
+    </div>
+  </div>
+</section>
+{% endblock %}

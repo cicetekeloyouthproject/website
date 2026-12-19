@@ -1,0 +1,31 @@
+{
+  "title": "Donate",
+  "description": "Give to the Cicetekelo Youth Project in Ndola, Zambia, online on Dai cistai or by bank transfer.",
+  "heading": "Give to the Cicetekelo Youth Project",
+  "intro": "Your gift pays for meals, school fees, uniforms and beds in our three centres in Ndola, and for the staff who go out on the streets by day and at night.",
+  "online": {
+    "heading": "Give online",
+    "text": "You can give online on Dai cistai, the fundraising site of the Pope John XXIII Community, where our page is written in Italian.",
+    "button": "Give on Dai cistai"
+  },
+  "bank": {
+    "heading": "Bank transfer",
+    "text": "You can also give by bank transfer to our account in Zambia. Please write \"Cicetekelo Youth Project\" as the payment reference, so that the gift reaches the project.",
+    "account_name": "",
+    "bank_name": "",
+    "account_number": "",
+    "branch": "",
+    "swift": "",
+    "missing": "We are adding the account details to this page. Until then, write to us on Facebook or Instagram and we will send them to you."
+  },
+  "volunteer": {
+    "heading": "Volunteer",
+    "text": "Young Italians can spend a year with us as White Helmets (Caschi Bianchi), through the civil service of the Pope John XXIII Community. This year, they work alongside our staff at the Luigi Drop-in Centre, at Nkwazi and at Minsundu.",
+    "link": "https://www.serviziocivile.apg23.org",
+    "link_text": "Civil service with APG23"
+  },
+  "partners": {
+    "heading": "Companies and foundations",
+    "text": "We prepare project proposals and narrative reports for foundations, companies and public donors. Write to us to plan a grant or a partnership, and we will send you our latest annual report."
+  }
+}

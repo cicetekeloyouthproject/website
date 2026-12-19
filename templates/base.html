@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title }}</title>
+<meta name="description" content="{{ page.description }}">
+<meta property="og:title" content="{{ page.title }}">
+<meta property="og:description" content="{{ page.description }}">
+{% block og_image %}{% endblock %}
+<link rel="icon" href="{{ root }}assets/seal-red.svg" type="image/svg+xml">
+<link rel="preload" href="{{ root }}assets/fonts/ubuntu-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ root }}assets/fonts/open-sans-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ root }}assets/site.css">
+<script src="{{ root }}assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="top__inner">
+    <a class="brand" href="{{ root }}index.html">
+      <img src="{{ root }}assets/seal-red.svg" alt="" width="48" height="48">
+      <span>{{ site.site_name }}</span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="{{ root }}index.html#path">The path</a>
+      <a href="{{ root }}index.html#centres">Centres</a>
+      <a href="{{ root }}index.html#enterprises">Social enterprises</a>
+      <a href="{{ root }}index.html#story">Stories</a>
+    </nav>
+    <a class="btn btn--red top__donate" href="{{ root }}donate/index.html"{% if path == "/donate/" %} aria-current="page"{% endif %}>Donate</a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu">
+      <svg aria-hidden="true" width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M3 6h16M3 11h16M3 16h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+{% block main %}{% endblock %}
+</main>
+
+<footer class="foot">
+  <div class="foot__inner">
+    <div class="foot__id">
+      <img src="{{ root }}assets/seal-white.svg" alt="" width="72" height="72">
+      <div>
+        <p class="foot__name">{{ site.legal_name }}</p>
+        <p>{{ site.address }}</p>
+        {% if site.email %}<p><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>{% endif %}
+        {% if site.phone %}<p><a href="tel:{{ site.phone|replace(' ', '') }}">{{ site.phone }}</a></p>{% endif %}
+        <p>{{ site.partner_note }}</p>
+      </div>
+    </div>
+    <ul class="foot__links">
+      <li><a href="{{ root }}donate/index.html">Donate</a></li>
+      <li><a href="{{ site.facebook }}">Facebook</a></li>
+      <li><a href="{{ site.instagram }}">Instagram</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>

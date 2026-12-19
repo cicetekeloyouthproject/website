@@ -6,6 +6,7 @@ backend:
   branch: main
   # Login service on the CYP Google Cloud project. Set when it is running.
   base_url: https://REPLACE-WITH-LOGIN-SERVICE
+  auth_endpoint: auth
   commit_messages:
     update: "Website: {{collection}} {{slug}} changed by {{author-name}}"
     uploadMedia: "Website: photo {{path}} added"
