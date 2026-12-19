@@ -13,6 +13,21 @@
 <link rel="preload" href="{{ root }}assets/fonts/open-sans-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{{ root }}assets/site.css?v={{ asset_v }}">
 <script src="{{ root }}assets/site.js?v={{ asset_v }}" defer></script>
+  <script type="application/ld+json">{{ {
+    "@context": "https://schema.org",
+    "@type": "NGO",
+    "name": site.site_name,
+    "legalName": site.legal_name,
+    "url": "https://cicetekelo.org/",
+    "logo": "https://cicetekelo.org/assets/seal-red.svg",
+    "foundingDate": "1997",
+    "address": {"@type": "PostalAddress", "streetAddress": "745 Minsundu Road, P.O. Box 72055", "addressLocality": "Ndola", "addressCountry": "ZM"},
+    "identifier": [
+      {"@type": "PropertyValue", "propertyID": "PACRA company number", "value": "73017"},
+      {"@type": "PropertyValue", "propertyID": "NGO registration number", "value": "RNGO 101/2748/2025"}
+    ],
+    "sameAs": [site.facebook, site.instagram]
+  }|tojson }}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -45,6 +60,7 @@
       <img src="{{ root }}assets/seal-white.svg" alt="" width="72" height="72">
       <div>
         <p class="foot__name">{{ site.legal_name }}</p>
+        {% if site.registration %}<p>{{ site.registration }}</p>{% endif %}
         <p>{{ site.address }}</p>
         {% if site.email %}<p><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>{% endif %}
         {% if site.phone %}<p><a href="tel:{{ site.phone|replace(' ', '') }}">{{ site.phone }}</a></p>{% endif %}

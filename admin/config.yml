@@ -321,6 +321,7 @@ collections:
         fields:
           - {name: site_name, label: "Nome nella barra in alto", widget: string}
           - {name: legal_name, label: "Nome legale in fondo alla pagina", widget: string}
+          - {name: registration, label: "Numeri di registrazione in fondo alla pagina", widget: string, hint: "Servono a Google e ai donatori per riconoscere l'organizzazione. Non toglierli."}
           - {name: tagline, label: "Riga sopra il titolo grande della home", widget: string}
           - {name: address, label: "Indirizzo", widget: string}
           - {name: email, label: "Email", widget: string, required: false, hint: "Lascialo vuoto per non mostrarla."}
