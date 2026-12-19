@@ -63,7 +63,7 @@
 
 <section class="story" id="story" aria-label="A story">
   <figure class="wrap story__inner">
-    <blockquote><p>{{ page.story.quote }}</p></blockquote>
+    <div class="story__text"><p>{{ page.story.quote }}</p></div>
     <figcaption>{{ page.story.source }}</figcaption>
     {% if page.story.link %}<a class="story__link" href="{{ page.story.link }}">{{ page.story.link_text }}</a>{% endif %}
   </figure>
@@ -85,7 +85,7 @@
 
 <section class="give" aria-labelledby="give-h">
   <div class="wrap give__inner">
-    <h2 id="give-h">Your gift pays for food, school and a bed in Ndola.</h2>
+    <h2 id="give-h">Every gift pays for meals, school fees and a safe place to sleep for children in Ndola.</h2>
     <div class="actions">
       <a class="btn btn--light" href="{{ site.donate_url }}">Give on Dai cistai</a>
       <a class="btn btn--ghost" href="{{ root }}donate/index.html#bank">Bank transfer</a>

@@ -1,50 +1,57 @@
 {
   "title": "Cicetekelo Youth Project, Ndola, Zambia",
-  "description": "Since 1997 the Cicetekelo Youth Project takes in children who live on the streets of Ndola, Zambia, and gives them food, a home, school and a trade.",
+  "description": "Since 1997, the Cicetekelo Youth Project has worked with children who live on the streets of Ndola, Zambia, through three centres, a community school, a skills training centre and visits to their families.",
   "hero": {
-    "heading": "Since 1997 we take in the children who live on the streets of Ndola.",
-    "text": "We give them food, a bed, school and a trade, and we help them go back to their families. Cicetekelo means hope.",
-    "photo": "/media/hero-group-minsundu.jpg",
-    "photo_alt": "Children and staff sitting together in front of the Minsundu Youth Centre"
+    "heading": "Since 1997, children from the streets of Ndola have found food, a bed and a school with us.",
+    "text": "The project began with 33 boys taken in from a dump in a poor area of Ndola. Today, our staff work from three centres in the city, where they meet children on the street, give them a place to stay, send them to school and visit their families at home.",
+    "photo": "/media/hero-nkwazi-group.jpg",
+    "photo_alt": "Children of the Nkwazi Children Centre crowd together in front of the camera"
   },
   "path": {
-    "heading": "From the street to a job",
-    "intro": "Most children reach us through the street team. Five steps follow, in three centres.",
+    "heading": "How a child leaves the street",
+    "intro": "Most children meet us during the street rounds of the Luigi Drop-in Centre. What happens next depends on each child and family, so not every child goes through all six steps, and some go back home early with our support.",
     "steps": [
       {
         "title": "On the street",
-        "place": "Ndola town and bus station",
-        "text": "Every week our staff walk the streets of Ndola and talk with the children who sleep there.",
-        "photo": "/media/path-1-street.jpg",
-        "photo_alt": "A boy with a backpack walking on a dirt road"
+        "place": "Streets of Ndola",
+        "text": "Our staff go out on the streets of Ndola by day and at night, to meet children where they sleep and work and to build trust with them. In 2025, 154 children met us only during these rounds, 70 by day and 84 at night.",
+        "photo": "/media/step-1-street.jpg",
+        "photo_alt": "Three boys sitting in the sand at the side of a road"
       },
       {
         "title": "First contact",
         "place": "Luigi Drop-in Centre",
-        "text": "At the drop-in centre on Broadway Road children eat, rest and meet our staff.",
-        "photo": "/media/path-2-dropin.jpg",
-        "photo_alt": "Boys in jackets at the Luigi Drop-in Centre in the evening"
+        "text": "At the Luigi Drop-in Centre, children eat, wash, rest, receive medical care and play football or basketball, while staff listen to them and start looking for their families. In 2025, 139 children came to the day centre.",
+        "photo": "/media/step-2-luigi.jpg",
+        "photo_alt": "Boys playing table football at the Luigi Drop-in Centre"
       },
       {
-        "title": "Home and school",
-        "place": "Nkwazi and Minsundu",
-        "text": "Younger children spend the day at Nkwazi and go to its community school. Older ones live at Minsundu and go to secondary school.",
-        "photo": "/media/path-3-school.jpg",
-        "photo_alt": "Pupils writing at their desks in a classroom"
+        "title": "Leaving the street",
+        "place": "Minsundu Children Section",
+        "text": "A child who decides to leave the street can live at the Minsundu Children Section, a temporary home where the rehabilitation plan begins. From there, the child goes back to the family with help for school, or moves on to the next steps.",
+        "photo": "/media/step-3-minsundu-children.jpg",
+        "photo_alt": "Boys leaning on a table in a room of the Minsundu Children Section, with bunk beds behind them"
       },
       {
-        "title": "A trade",
-        "place": "Skills Training Centre, Minsundu",
-        "text": "Two-year courses in agriculture, mechanics and carpentry, registered with TEVETA.",
-        "photo": "/media/path-4-skills.jpg",
-        "photo_alt": "Students in blue overalls at the skills training centre"
+        "title": "School",
+        "place": "Nkwazi Children Centre",
+        "text": "At the Cicetekelo Community School in Nkwazi, children who have missed years of school catch up at their own level and eat breakfast and lunch every day, before moving to a government school. In 2025, the school counted 144 pupils, including children who live at Minsundu, while our School Section paid fees, uniforms and shoes for 197 children in other schools.",
+        "photo": "/media/step-4-school.jpg",
+        "photo_alt": "A boy in a blue school shirt with his school bag at the Nkwazi Children Centre"
       },
       {
-        "title": "Family and work",
+        "title": "Secondary school or a trade",
+        "place": "Minsundu Youth Centre",
+        "text": "Young people over 16, from our own centres or sent by other organisations, live at the Minsundu Youth Centre or come in by day. They go on to secondary school up to grade 12, or follow a two-year course in agriculture, mechanics or carpentry at our Skills Training Centre, registered with TEVETA, with a placement in local companies in the second year.",
+        "photo": "/media/step-5-mechanics.jpg",
+        "photo_alt": "Students in blue overalls work on an engine at the Minsundu Skills Training Centre"
+      },
+      {
+        "title": "Back to the family",
         "place": "Family Section",
-        "text": "Social workers visit families at home and prepare each return. Graduates look for work with our help.",
-        "photo": "/media/path-5-family.jpg",
-        "photo_alt": "A young man standing with his mother outside their home"
+        "text": "Our Family Section visits children and their families at home, prepares each return and keeps following the family afterwards; in 2025, it worked with 145 children and young people. At Nkwazi, mothers and guardians of children who have gone home save together in SILC groups and use the savings to start small businesses.",
+        "photo": "/media/step-6-family-pact.jpg",
+        "photo_alt": "A mother and her son read and sign the commitment between the project, the family and the young person, June 2026"
       }
     ]
   },
@@ -54,64 +61,64 @@
       {
         "name": "Luigi Drop-in Centre",
         "colour": "luigi",
-        "text": "Day centre near the bus station. The first place a child from the street comes to.",
-        "photo": "/media/path-2-dropin-b.jpg",
-        "photo_alt": "Two children at the Luigi Drop-in Centre"
+        "text": "A day centre for children who live and work on the streets of Ndola, and the base for the day and night street rounds. In 2025, it worked with 320 children.",
+        "photo": "/media/centre-luigi.jpg",
+        "photo_alt": "Children drawing at a table with a staff member at the Luigi Drop-in Centre"
+      },
+      {
+        "name": "Minsundu Centre",
+        "colour": "minsundu",
+        "text": "The Children Section is a temporary home for children who have just left the street. The Youth Centre hosts young people over 16, residents and non-residents, and the Skills Training Centre. In 2025, Minsundu counted 128 children and young people.",
+        "photo": "/media/centre-minsundu.jpg",
+        "photo_alt": "Residents of Minsundu in the winter jackets given to each of them in June 2026"
       },
       {
         "name": "Nkwazi Children Centre",
         "colour": "nkwazi",
-        "text": "Day centre and community school for primary-age children in the Nkwazi compound.",
-        "photo": "/media/path-3-class.jpg",
-        "photo_alt": "A classroom at the community school"
-      },
-      {
-        "name": "Minsundu Youth Centre",
-        "colour": "minsundu",
-        "text": "Home for young people in secondary school and training, with the Skills Training Centre and the farms.",
-        "photo": "/media/centre-building-team.jpg",
-        "photo_alt": "Staff in front of a building with the red Cicetekelo logo"
+        "text": "A day centre in Nkwazi Overspill for children who have left the street and for vulnerable children and orphans from the nearby compounds. It runs the Cicetekelo Community School, which stays open at weekends.",
+        "photo": "/media/centre-nkwazi.jpg",
+        "photo_alt": "Pupils at their desks in a classroom of the Nkwazi Children Centre"
       }
     ]
   },
   "enterprises": {
-    "heading": "Gigibontà and the farms",
-    "text": "Gigibontà makes ice cream in Ndola. The farms at Minsundu keep goats and grow crops. Both are social enterprises of the project.",
+    "heading": "Gigibontà and the Cicetekelo Social Farm",
+    "text": "Gigibontà makes gelato in Ndola with fresh local fruit. The Cicetekelo Social Farm keeps goats and grows maize for our kitchens, which feed more than 500 people a day across the project. In 2026, a container brought the farm a tractor and a seeder, paid for by the Gruppo Famiglie di Bentivoglio and Noi con l'Africa APS.",
     "photo": "/media/farm-goats.jpg",
-    "photo_alt": "A herder walking behind a flock of goats at the farm"
+    "photo_alt": "A herder walking behind a flock of goats at the Cicetekelo Social Farm"
   },
   "story": {
-    "quote": "Anthony lost his parents and was on the street at eight, looking for food and company. Through distance adoption and the Cicetekelo programme he went back to school. Today he wants to become a surgeon.",
-    "source": "Anthony's story, Sempre News, July 2026",
+    "quote": "Anthony was eight when he lived on the street, looking for food and for someone to be with. After he met the Cicetekelo Youth Project, he found protection and went back to school. Today, he attends secondary school and wants to become a surgeon.",
+    "source": "From an article by Chiara Franchini in Sempre News, July 2026",
     "link": "https://www.instagram.com/p/DafDaCaDJCW/",
     "link_text": "Read Anthony's story"
   },
   "latest": {
-    "heading": "From the centres this year",
+    "heading": "This year at Cicetekelo",
     "photos": [
       {
-        "photo": "/media/sports-basket.jpg",
-        "alt": "The basketball team with the coach"
-      },
-      {
-        "photo": "/media/graduation.jpg",
-        "alt": "A graduate in gown and cap throws his hands up"
+        "photo": "/media/latest-parents.jpg",
+        "alt": "Parents and young people at the meeting with the School Section, June 2026"
       },
       {
         "photo": "/media/path-3-meal.jpg",
-        "alt": "Children eating lunch at the canteen"
+        "alt": "Two boys eat lunch from metal trays at a Cicetekelo canteen"
       },
       {
-        "photo": "/media/sports-football.jpg",
-        "alt": "Football team in yellow shirts"
+        "photo": "/media/latest-court.jpg",
+        "alt": "The Cicetekelo logo painted on the new basketball court, September 2026"
       },
       {
-        "photo": "/media/farm-trees.jpg",
-        "alt": "Planting trees at the farm"
+        "photo": "/media/sports-basket.jpg",
+        "alt": "A basketball team with its coach"
       },
       {
-        "photo": "/media/play-water.jpg",
-        "alt": "Children playing in the water"
+        "photo": "/media/graduation.jpg",
+        "alt": "A young man in a gown lifts his cap at a graduation ceremony"
+      },
+      {
+        "photo": "/media/latest-zambezi.jpg",
+        "alt": "Young people of the project grill meat on a boat on the Zambezi, December 2026"
       }
     ]
   }

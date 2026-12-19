@@ -88,11 +88,11 @@ collections:
             name: story
             widget: object
             fields:
-              - {name: quote, label: "La storia in due o tre frasi", widget: text}
-              - {name: source, label: "Da dove viene", widget: string, hint: "Per esempio: Anthony's story, Sempre News, July 2026"}
+              - {name: quote, label: "La storia in due o tre frasi", widget: text, hint: "Chi è, cosa gli è successo, cosa ha fatto il progetto, cosa fa oggi. Solo fatti detti dalla fonte."}
+              - {name: source, label: "Da dove viene", widget: string, hint: "Per esempio: From an article by Chiara Franchini in Sempre News, July 2026"}
               - {name: link, label: "Link alla storia completa", widget: string, required: false}
               - {name: link_text, label: "Parole del link", widget: string, required: false}
-          - label: "Foto dai centri"
+          - label: "Foto di quest'anno"
             name: latest
             widget: object
             fields:
