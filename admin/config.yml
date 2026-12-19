@@ -1,0 +1,163 @@
+# Editor for the Cicetekelo website (Decap CMS).
+# Claudia changes texts and photos here. Layout and code are in templates/ and assets/.
+backend:
+  name: github
+  repo: cicetekeloyouthproject/website
+  branch: main
+  # Login service on the CYP Google Cloud project. Set when it is running.
+  base_url: https://REPLACE-WITH-LOGIN-SERVICE
+  commit_messages:
+    update: "Website: {{collection}} {{slug}} changed by {{author-name}}"
+    uploadMedia: "Website: photo {{path}} added"
+
+site_url: https://cicetekelo.org
+display_url: https://cicetekelo.org
+logo_url: /assets/seal-red.svg
+locale: it
+
+# On localhost Decap uses decap-server instead of GitHub (npx decap-server).
+local_backend: true
+
+media_folder: media
+public_folder: /media
+
+collections:
+  - name: pages
+    label: Pagine del sito
+    description: "Apri una pagina, cambia le parole o le foto, poi premi Pubblica e Pubblica ora. Il sito si aggiorna in circa due minuti. Scrivi i testi in inglese."
+    editor:
+      preview: false
+    files:
+      - name: home
+        label: Home (pagina principale)
+        file: content/home.json
+        fields:
+          - {name: title, label: "Titolo nella scheda del browser", widget: string}
+          - {name: description, label: "Descrizione breve per Google (una frase)", widget: text}
+          - label: "Inizio della pagina"
+            name: hero
+            widget: object
+            collapsed: false
+            fields:
+              - {name: heading, label: "Titolo grande", widget: string, hint: "Una frase di 12-18 parole, con un fatto: un anno, un luogo o un numero."}
+              - {name: text, label: "Testo sotto il titolo", widget: text, hint: "Due frasi: come è cominciato il progetto e cosa facciamo oggi."}
+              - {name: photo, label: "Foto grande", widget: image, hint: "Una foto orizzontale con persone. Meglio se larga almeno 1600 pixel."}
+              - {name: photo_alt, label: "Cosa mostra la foto", widget: string, hint: "Serve a chi non vede e a Google. Poche parole, in inglese. Niente nomi di bambini."}
+          - label: "Il percorso, dalla strada al lavoro"
+            name: path
+            widget: object
+            fields:
+              - {name: heading, label: "Titolo", widget: string}
+              - {name: intro, label: "Testo sotto il titolo", widget: text}
+              - label: "Tappe"
+                name: steps
+                widget: list
+                summary: "{{fields.title}}"
+                min: 3
+                max: 6
+                fields:
+                  - {name: title, label: "Nome della tappa", widget: string}
+                  - {name: place, label: "Dove succede", widget: string}
+                  - {name: text, label: "Cosa succede", widget: text, hint: "Due frasi: chi fa cosa e dove. Se c'è, un numero con il suo anno (In 2025, ...)."}
+                  - {name: photo, label: "Foto", widget: image}
+                  - {name: photo_alt, label: "Cosa mostra la foto", widget: string}
+          - label: "Centri"
+            name: centres
+            widget: object
+            fields:
+              - {name: heading, label: "Titolo", widget: string}
+              - label: "Centri"
+                name: items
+                widget: list
+                summary: "{{fields.name}}"
+                fields:
+                  - {name: name, label: "Nome del centro", widget: string}
+                  - {name: colour, label: "Colore del centro", widget: select, options: [{label: "Luigi (blu)", value: luigi}, {label: "Minsundu (giallo)", value: minsundu}, {label: "Nkwazi (verde)", value: nkwazi}]}
+                  - {name: text, label: "Una frase sul centro", widget: text}
+                  - {name: photo, label: "Foto", widget: image}
+                  - {name: photo_alt, label: "Cosa mostra la foto", widget: string}
+          - label: "Imprese sociali"
+            name: enterprises
+            widget: object
+            fields:
+              - {name: heading, label: "Titolo", widget: string}
+              - {name: text, label: "Testo", widget: text}
+              - {name: photo, label: "Foto", widget: image}
+              - {name: photo_alt, label: "Cosa mostra la foto", widget: string}
+          - label: "Storia"
+            name: story
+            widget: object
+            fields:
+              - {name: quote, label: "La storia in due o tre frasi", widget: text, hint: "Chi è, cosa gli è successo, cosa ha fatto il progetto, cosa fa oggi. Solo fatti detti dalla fonte."}
+              - {name: source, label: "Da dove viene", widget: string, hint: "Per esempio: From an article by Chiara Franchini in Sempre News, July 2026"}
+              - {name: link, label: "Link alla storia completa", widget: string, required: false}
+              - {name: link_text, label: "Parole del link", widget: string, required: false}
+          - label: "Foto di quest'anno"
+            name: latest
+            widget: object
+            fields:
+              - {name: heading, label: "Titolo", widget: string}
+              - label: "Foto"
+                name: photos
+                widget: list
+                summary: "{{fields.alt}}"
+                hint: "Sei foto riempiono la riga sul computer."
+                fields:
+                  - {name: photo, label: "Foto", widget: image}
+                  - {name: alt, label: "Cosa mostra la foto", widget: string}
+      - name: donate
+        label: Pagina Donate (donazioni)
+        file: content/donate.json
+        fields:
+          - {name: title, label: "Titolo nella scheda del browser", widget: string}
+          - {name: description, label: "Descrizione breve per Google (una frase)", widget: text}
+          - {name: heading, label: "Titolo grande", widget: string}
+          - {name: intro, label: "Testo sotto il titolo", widget: text}
+          - label: "Dona online"
+            name: online
+            widget: object
+            fields:
+              - {name: heading, label: "Titolo", widget: string}
+              - {name: text, label: "Testo", widget: text}
+              - {name: button, label: "Parole del pulsante", widget: string}
+          - label: "Bonifico"
+            name: bank
+            widget: object
+            collapsed: false
+            fields:
+              - {name: heading, label: "Titolo", widget: string}
+              - {name: text, label: "Testo sopra i dati del conto", widget: text}
+              - {name: account_name, label: "Intestatario del conto", widget: string, required: false}
+              - {name: bank_name, label: "Banca", widget: string, required: false}
+              - {name: account_number, label: "Numero di conto", widget: string, required: false, hint: "I dati del conto appaiono sul sito solo quando questo campo è pieno."}
+              - {name: branch, label: "Filiale", widget: string, required: false}
+              - {name: swift, label: "Codice SWIFT", widget: string, required: false}
+              - {name: missing, label: "Testo mostrato finché il numero di conto è vuoto", widget: text}
+          - label: "Volontariato"
+            name: volunteer
+            widget: object
+            fields:
+              - {name: heading, label: "Titolo", widget: string}
+              - {name: text, label: "Testo", widget: text}
+              - {name: link, label: "Link", widget: string}
+              - {name: link_text, label: "Parole del link", widget: string}
+          - label: "Aziende e fondazioni"
+            name: partners
+            widget: object
+            fields:
+              - {name: heading, label: "Titolo", widget: string}
+              - {name: text, label: "Testo", widget: text}
+      - name: settings
+        label: Contatti e link (in tutte le pagine)
+        file: content/settings.json
+        fields:
+          - {name: site_name, label: "Nome nella barra in alto", widget: string}
+          - {name: legal_name, label: "Nome legale in fondo alla pagina", widget: string}
+          - {name: tagline, label: "Riga sopra il titolo grande della home", widget: string}
+          - {name: address, label: "Indirizzo", widget: string}
+          - {name: email, label: "Email", widget: string, required: false, hint: "Lascialo vuoto per non mostrarla."}
+          - {name: phone, label: "Telefono o WhatsApp", widget: string, required: false, hint: "Lascialo vuoto per non mostrarlo."}
+          - {name: facebook, label: "Link della pagina Facebook", widget: string}
+          - {name: instagram, label: "Link di Instagram", widget: string}
+          - {name: donate_url, label: "Link del pulsante Donate", widget: string}
+          - {name: partner_note, label: "Riga su APG23 in fondo alla pagina", widget: string}
