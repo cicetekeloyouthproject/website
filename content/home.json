@@ -1,0 +1,118 @@
+{
+  "title": "Cicetekelo Youth Project, Ndola, Zambia",
+  "description": "Since 1997 the Cicetekelo Youth Project takes in children who live on the streets of Ndola, Zambia, and gives them food, a home, school and a trade.",
+  "hero": {
+    "heading": "Since 1997 we take in the children who live on the streets of Ndola.",
+    "text": "We give them food, a bed, school and a trade, and we help them go back to their families. Cicetekelo means hope.",
+    "photo": "/media/hero-group-minsundu.jpg",
+    "photo_alt": "Children and staff sitting together in front of the Minsundu Youth Centre"
+  },
+  "path": {
+    "heading": "From the street to a job",
+    "intro": "Most children reach us through the street team. Five steps follow, in three centres.",
+    "steps": [
+      {
+        "title": "On the street",
+        "place": "Ndola town and bus station",
+        "text": "Every week our staff walk the streets of Ndola and talk with the children who sleep there.",
+        "photo": "/media/path-1-street.jpg",
+        "photo_alt": "A boy with a backpack walking on a dirt road"
+      },
+      {
+        "title": "First contact",
+        "place": "Luigi Drop-in Centre",
+        "text": "At the drop-in centre on Broadway Road children eat, rest and meet our staff.",
+        "photo": "/media/path-2-dropin.jpg",
+        "photo_alt": "Boys in jackets at the Luigi Drop-in Centre in the evening"
+      },
+      {
+        "title": "Home and school",
+        "place": "Nkwazi and Minsundu",
+        "text": "Younger children spend the day at Nkwazi and go to its community school. Older ones live at Minsundu and go to secondary school.",
+        "photo": "/media/path-3-school.jpg",
+        "photo_alt": "Pupils writing at their desks in a classroom"
+      },
+      {
+        "title": "A trade",
+        "place": "Skills Training Centre, Minsundu",
+        "text": "Two-year courses in agriculture, mechanics and carpentry, registered with TEVETA.",
+        "photo": "/media/path-4-skills.jpg",
+        "photo_alt": "Students in blue overalls at the skills training centre"
+      },
+      {
+        "title": "Family and work",
+        "place": "Family Section",
+        "text": "Social workers visit families at home and prepare each return. Graduates look for work with our help.",
+        "photo": "/media/path-5-family.jpg",
+        "photo_alt": "A young man standing with his mother outside their home"
+      }
+    ]
+  },
+  "centres": {
+    "heading": "Three centres in Ndola",
+    "items": [
+      {
+        "name": "Luigi Drop-in Centre",
+        "colour": "luigi",
+        "text": "Day centre near the bus station. The first place a child from the street comes to.",
+        "photo": "/media/path-2-dropin-b.jpg",
+        "photo_alt": "Two children at the Luigi Drop-in Centre"
+      },
+      {
+        "name": "Nkwazi Children Centre",
+        "colour": "nkwazi",
+        "text": "Day centre and community school for primary-age children in the Nkwazi compound.",
+        "photo": "/media/path-3-class.jpg",
+        "photo_alt": "A classroom at the community school"
+      },
+      {
+        "name": "Minsundu Youth Centre",
+        "colour": "minsundu",
+        "text": "Home for young people in secondary school and training, with the Skills Training Centre and the farms.",
+        "photo": "/media/centre-building-team.jpg",
+        "photo_alt": "Staff in front of a building with the red Cicetekelo logo"
+      }
+    ]
+  },
+  "enterprises": {
+    "heading": "Gigibontà and the farms",
+    "text": "Gigibontà makes ice cream in Ndola. The farms at Minsundu keep goats and grow crops. Both are social enterprises of the project.",
+    "photo": "/media/farm-goats.jpg",
+    "photo_alt": "A herder walking behind a flock of goats at the farm"
+  },
+  "story": {
+    "quote": "Anthony lost his parents and was on the street at eight, looking for food and company. Through distance adoption and the Cicetekelo programme he went back to school. Today he wants to become a surgeon.",
+    "source": "Anthony's story, Sempre News, July 2026",
+    "link": "https://www.instagram.com/p/DafDaCaDJCW/",
+    "link_text": "Read Anthony's story"
+  },
+  "latest": {
+    "heading": "From the centres this year",
+    "photos": [
+      {
+        "photo": "/media/sports-basket.jpg",
+        "alt": "The basketball team with the coach"
+      },
+      {
+        "photo": "/media/graduation.jpg",
+        "alt": "A graduate in gown and cap throws his hands up"
+      },
+      {
+        "photo": "/media/path-3-meal.jpg",
+        "alt": "Children eating lunch at the canteen"
+      },
+      {
+        "photo": "/media/sports-football.jpg",
+        "alt": "Football team in yellow shirts"
+      },
+      {
+        "photo": "/media/farm-trees.jpg",
+        "alt": "Planting trees at the farm"
+      },
+      {
+        "photo": "/media/play-water.jpg",
+        "alt": "Children playing in the water"
+      }
+    ]
+  }
+}

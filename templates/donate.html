@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+{% block main %}
+<section class="page-head">
+  <div class="wrap">
+    <h1>{{ page.heading }}</h1>
+    <p class="lead">{{ page.intro }}</p>
+  </div>
+</section>
+<div class="chitenge" aria-hidden="true"></div>
+
+<div class="wrap give-ways">
+  <section class="way way--main" aria-labelledby="online-h">
+    <h2 id="online-h">{{ page.online.heading }}</h2>
+    <p>{{ page.online.text }}</p>
+    <a class="btn btn--red" href="{{ site.donate_url }}">{{ page.online.button }}</a>
+  </section>
+
+  <section class="way" id="bank" aria-labelledby="bank-h">
+    <h2 id="bank-h">{{ page.bank.heading }}</h2>
+    {% set b = page.bank %}
+    {% if b.account_number %}
+    <p>{{ b.text }}</p>
+    <dl class="bank">
+      {% if b.account_name %}<dt>Account name</dt><dd>{{ b.account_name }}</dd>{% endif %}
+      {% if b.bank_name %}<dt>Bank</dt><dd>{{ b.bank_name }}</dd>{% endif %}
+      <dt>Account number</dt><dd>{{ b.account_number }}</dd>
+      {% if b.branch %}<dt>Branch</dt><dd>{{ b.branch }}</dd>{% endif %}
+      {% if b.swift %}<dt>SWIFT</dt><dd>{{ b.swift }}</dd>{% endif %}
+    </dl>
+    {% else %}
+    <p>{{ b.missing }}</p>
+    <a class="btn btn--outline" href="{{ site.facebook }}">Write to us on Facebook</a>
+    {% endif %}
+  </section>
+
+  <section class="way" aria-labelledby="vol-h">
+    <h2 id="vol-h">{{ page.volunteer.heading }}</h2>
+    <p>{{ page.volunteer.text }}</p>
+    <a class="btn btn--outline" href="{{ page.volunteer.link }}">{{ page.volunteer.link_text }}</a>
+  </section>
+
+  <section class="way" aria-labelledby="partners-h">
+    <h2 id="partners-h">{{ page.partners.heading }}</h2>
+    <p>{{ page.partners.text }}</p>
+    {% if site.email %}<a class="btn btn--outline" href="mailto:{{ site.email }}">Write to {{ site.email }}</a>
+    {% else %}<a class="btn btn--outline" href="{{ site.facebook }}">Write to us on Facebook</a>{% endif %}
+  </section>
+</div>
+{% endblock %}
