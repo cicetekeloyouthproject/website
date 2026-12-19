@@ -47,6 +47,23 @@
   {% endif %}
 </section>
 
+<section class="band" aria-labelledby="donors-h">
+  <div class="wrap">
+    <h2 id="donors-h">{{ page.donors.heading }}</h2>
+    <p class="lead">{{ page.donors.intro }}</p>
+    <ul class="donors">
+      {% for d in page.donors['items'] %}
+      <li class="donor">
+        {% if d.link %}<a class="donor__mark" href="{{ d.link }}" rel="noopener">{% else %}<div class="donor__mark">{% endif %}
+          {% if d.logo %}<img src="{{ root }}{{ d.logo.lstrip('/') }}" alt="{{ d.name }}" loading="lazy" decoding="async">{% else %}<span class="donor__name">{{ d.name }}</span>{% endif %}
+        {% if d.link %}</a>{% else %}</div>{% endif %}
+        <p>{{ d.support }}</p>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
 <div class="wrap two-cols block">
   <section aria-labelledby="partners-h">
     <h2 id="partners-h">{{ page.partners.heading }}</h2>

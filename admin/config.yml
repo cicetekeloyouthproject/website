@@ -198,6 +198,22 @@ collections:
                   - {name: name, label: "Nome e cognome", widget: string}
                   - {name: role, label: "Ruolo", widget: string, hint: "In inglese, per esempio: Head of Department, Social worker, Teacher at Nkwazi."}
                   - {name: photo, label: "Foto", widget: image, required: false, hint: "Foto verticale del viso, con la persona d'accordo."}
+          - label: "Donatori (Our donors)"
+            name: donors
+            widget: object
+            fields:
+              - {name: heading, label: "Titolo", widget: string}
+              - {name: intro, label: "Testo sotto il titolo", widget: text}
+              - label: "Donatori"
+                label_singular: "donatore"
+                name: items
+                widget: list
+                summary: "{{fields.name}}"
+                fields:
+                  - {name: name, label: "Nome", widget: string}
+                  - {name: logo, label: "Logo ufficiale", widget: image, required: false, media_folder: /media/logos, public_folder: /media/logos, hint: "Solo il file ufficiale mandato dal donatore o preso dal suo sito, meglio PNG con sfondo trasparente o SVG. Senza logo il sito mostra il nome."}
+                  - {name: link, label: "Sito del donatore", widget: string, required: false, hint: "Indirizzo completo, per esempio https://www.apg23.org. Si può lasciare vuoto."}
+                  - {name: support, label: "Cosa sostiene", widget: text, hint: "Una frase con cosa paga o cosa ha fatto, per esempio: Supports basketball at the Cicetekelo sports centre."}
           - label: "Con chi lavoriamo"
             name: partners
             widget: object

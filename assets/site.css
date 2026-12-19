@@ -202,3 +202,12 @@ ul,ol{list-style:none;margin:0;padding:0}
 .doc__body a{font-weight:600}
 .doc__meta,.doc__note{color:var(--ink-muted);font-size:.95em}
 .block .lead+.btn{margin-top:24px}
+.donors{display:grid;gap:32px 40px;margin-top:40px}
+@media (min-width:700px){.donors{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1050px){.donors{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.donor__mark{display:flex;align-items:center;justify-content:center;height:clamp(96px,12vw,120px);padding:20px 28px;margin-bottom:14px;
+  background:#fff;border:1px solid var(--line);color:var(--ink);text-decoration:none}
+a.donor__mark:hover{border-color:var(--red)}
+.donor__mark img{max-height:72px;max-width:100%;width:auto;object-fit:contain}
+.donor__name{font:700 20px/1.25 var(--display);text-align:center}
+.donor p{max-width:30em}

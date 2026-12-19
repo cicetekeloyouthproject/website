@@ -49,17 +49,56 @@
     "intro": "Zambian social workers, teachers, educators, coaches and cooks work in the centres every day, together with Italian volunteers of the White Helmets civil service.",
     "people": []
   },
+  "donors": {
+    "heading": "Our donors",
+    "intro": "These organisations pay for the centres, the school fees, the meals and the sports programmes, or have given equipment for the farm.",
+    "items": [
+      {
+        "name": "Pope John XXIII Community",
+        "logo": "",
+        "link": "https://www.apg23.org",
+        "support": "Founded the project in 1997 and funds the centres, with volunteers from Italy and the Dai cistai fundraising campaign."
+      },
+      {
+        "name": "Slum Dunk",
+        "logo": "",
+        "link": "",
+        "support": "Supports basketball at the Cicetekelo sports centre."
+      },
+      {
+        "name": "WeFootball",
+        "logo": "",
+        "link": "",
+        "support": "Supports the football teams and their coaches."
+      },
+      {
+        "name": "Zambia Association of Sisterhoods",
+        "logo": "",
+        "link": "",
+        "support": "Supports the SILC savings groups of mothers and guardians at Nkwazi."
+      },
+      {
+        "name": "Gruppo Famiglie di Bentivoglio",
+        "logo": "",
+        "link": "",
+        "support": "Together with Noi con l'Africa APS, gave the farm the tractor and seeder that grow maize for the canteens."
+      },
+      {
+        "name": "Noi con l'Africa APS",
+        "logo": "",
+        "link": "",
+        "support": "Together with Gruppo Famiglie di Bentivoglio, gave the farm a tractor and a seeder, shipped in a container in 2026."
+      }
+    ]
+  },
   "partners": {
     "heading": "Who we work with",
     "items": [
-      "Pope John XXIII Community (Association Pope John 23rd Zambia)",
       "Children in Need Network (CHIN) Zambia",
       "Ministry of Education",
       "Ministry of Health",
       "Department of Social Welfare",
-      "TEVETA (Technical Education, Vocational and Entrepreneurship Training Authority)",
-      "Zambia Association of Sisterhoods, which supports the SILC savings groups at Nkwazi",
-      "Gruppo Famiglie di Bentivoglio and Noi con l'Africa APS, Italy"
+      "TEVETA (Technical Education, Vocational and Entrepreneurship Training Authority)"
     ]
   },
   "legal": {
