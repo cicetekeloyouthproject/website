@@ -219,7 +219,15 @@ collections:
             widget: object
             fields:
               - {name: heading, label: "Titolo", widget: string}
-              - {name: items, label: "Partner", label_singular: "partner", widget: list, field: {name: name, label: "Nome", widget: string}}
+              - label: "Partner"
+                label_singular: "partner"
+                name: items
+                widget: list
+                summary: "{{fields.name}}"
+                fields:
+                  - {name: name, label: "Nome", widget: string}
+                  - {name: logo, label: "Logo ufficiale", widget: image, required: false, media_folder: /media/logos, public_folder: /media/logos, hint: "Solo il file ufficiale. Senza logo il sito mostra il nome."}
+                  - {name: link, label: "Sito", widget: string, required: false}
           - label: "Dati legali"
             name: legal
             widget: object

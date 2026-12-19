@@ -55,27 +55,27 @@
     "items": [
       {
         "name": "Pope John XXIII Community",
-        "logo": "",
+        "logo": "/media/logos/apg23.png",
         "link": "https://www.apg23.org",
         "support": "Founded the project in 1997 and funds the centres, with volunteers from Italy and the Dai cistai fundraising campaign."
       },
       {
-        "name": "Slum Dunk",
-        "logo": "",
+        "name": "Slums Dunk",
+        "logo": "/media/logos/slums-dunk.png",
         "link": "",
         "support": "Supports basketball at the Cicetekelo sports centre."
       },
       {
         "name": "WeFootball",
-        "logo": "",
+        "logo": "/media/logos/wefootball.jpg",
         "link": "",
         "support": "Supports the football teams and their coaches."
       },
       {
         "name": "Zambia Association of Sisterhoods",
-        "logo": "",
-        "link": "",
-        "support": "Supports the SILC savings groups of mothers and guardians at Nkwazi."
+        "logo": "/media/logos/zas.png",
+        "link": "https://zamsisters.org",
+        "support": "Supports the Family Section's work to bring children back to their families, through its child reintegration programme."
       },
       {
         "name": "Gruppo Famiglie di Bentivoglio",
@@ -86,7 +86,7 @@
       {
         "name": "Noi con l'Africa APS",
         "logo": "",
-        "link": "",
+        "link": "https://www.facebook.com/p/Noi-con-lAfrica-APS-100087245611766/",
         "support": "Together with Gruppo Famiglie di Bentivoglio, gave the farm a tractor and a seeder, shipped in a container in 2026."
       }
     ]
@@ -94,11 +94,31 @@
   "partners": {
     "heading": "Who we work with",
     "items": [
-      "Children in Need Network (CHIN) Zambia",
-      "Ministry of Education",
-      "Ministry of Health",
-      "Department of Social Welfare",
-      "TEVETA (Technical Education, Vocational and Entrepreneurship Training Authority)"
+      {
+        "name": "Children in Need Network (CHIN) Zambia",
+        "logo": "",
+        "link": ""
+      },
+      {
+        "name": "Ministry of Education",
+        "logo": "",
+        "link": ""
+      },
+      {
+        "name": "Ministry of Health",
+        "logo": "",
+        "link": ""
+      },
+      {
+        "name": "Department of Social Welfare",
+        "logo": "",
+        "link": ""
+      },
+      {
+        "name": "TEVETA (Technical Education, Vocational and Entrepreneurship Training Authority)",
+        "logo": "/media/logos/teveta.jpg",
+        "link": "https://www.teveta.org.zm"
+      }
     ]
   },
   "legal": {
