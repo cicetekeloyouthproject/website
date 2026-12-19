@@ -69,6 +69,8 @@ def main():
     OUT.mkdir()
     shutil.copytree(ROOT / "assets", OUT / "assets")
     shutil.copytree(ROOT / "admin", OUT / "admin")
+    # Full-size photos, so the editor at /admin can show them in its previews.
+    shutil.copytree(ROOT / "media", OUT / "media")
     for extra in ("CNAME",):
         if (ROOT / extra).exists():
             shutil.copy(ROOT / extra, OUT / extra)
