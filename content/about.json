@@ -7,7 +7,7 @@
     "heading": "Our history",
     "paragraphs": [
       "In 1997, members of the Pope John XXIII Community took in 33 boys who were living on a dump in a poor area of Ndola. In the following years the project opened the Luigi Drop-in Centre for children on the street, the Minsundu Centre for those who decide to leave it, and the Nkwazi Children Centre with its community school.",
-      "On 4 June 2008, the project was incorporated in Zambia as Cicetekelo Youth Project Limited, and in December 2025 it was registered with the NGO Registration Board. The Pope John XXIII Community, an Italian Catholic association present in Zambia since 1985, still supports the project with volunteers and fundraising."
+      "On 4 June 2008, the project was incorporated in Zambia as Cicetekelo Youth Project Limited, and in December 2025 it was registered with the NGO Registration Board. It remains a project of the Pope John XXIII Community, an Italian Catholic association present in Zambia since 1985, which sends a large part of the funds from Italy and the volunteers who work alongside the Zambian staff."
     ]
   },
   "aims": {
@@ -57,13 +57,7 @@
         "name": "Pope John XXIII Community",
         "logo": "/media/logos/apg23.png",
         "link": "https://www.apg23.org",
-        "support": "Founded the project in 1997 and funds the centres, with volunteers from Italy and the Dai cistai fundraising campaign."
-      },
-      {
-        "name": "Noi con l'Africa APS",
-        "logo": "/media/logos/noi-con-l-africa.jpg",
-        "link": "https://www.facebook.com/p/Noi-con-lAfrica-APS-100087245611766/",
-        "support": "An association in Grizzana Morandi, Italy, closely linked to the Pope John XXIII Community. It sends funds from Italy for the project, and in 2026 it shipped a tractor and a seeder for the farm."
+        "support": "Founded the project in 1997 and still sends a large part of its funds from Italy, raised through the Dai cistai campaign and its supporters, together with volunteers who work in the centres."
       },
       {
         "name": "Slums Dunk",
@@ -82,6 +76,12 @@
         "logo": "/media/logos/zas.png",
         "link": "https://zamsisters.org",
         "support": "Supports the Family Section's work to bring children back to their families, through its child reintegration programme."
+      },
+      {
+        "name": "Noi con l'Africa APS",
+        "logo": "/media/logos/noi-con-l-africa.jpg",
+        "link": "https://www.facebook.com/p/Noi-con-lAfrica-APS-100087245611766/",
+        "support": "Together with Gruppo Famiglie di Bentivoglio, gave the farm a tractor and a seeder, shipped in a container in 2026."
       }
     ]
   },
