@@ -35,8 +35,25 @@
   },
   "documents": {
     "heading": "Documents",
-    "items": [],
-    "empty": "We are preparing the documents for this page. Until then, write to us and we will send you our latest annual report and our registration certificates."
+    "items": [
+      {
+        "title": "NGO Certificate of Registration RNGO 101/2748/2025",
+        "year": 2025,
+        "kind": "Registration",
+        "language": "English",
+        "file": "/media/documents/ngo-certificate-of-registration-2025.pdf",
+        "note": "Issued by the NGO Registration Board on 22 December 2025, valid for five years."
+      },
+      {
+        "title": "Certificate of Incorporation, company no. 73017",
+        "year": 2008,
+        "kind": "Registration",
+        "language": "English",
+        "file": "/media/documents/certificate-of-incorporation-2008.pdf",
+        "note": "Cicetekelo Youth Project Limited, a company limited by guarantee, incorporated on 4 June 2008."
+      }
+    ],
+    "empty": "We are preparing the documents for this page. Until then, write to us and we will send you our latest annual report."
   },
   "ask": {
     "heading": "Ask us",
