@@ -148,6 +148,121 @@ collections:
             fields:
               - {name: heading, label: "Titolo", widget: string}
               - {name: text, label: "Testo", widget: text}
+      - name: about
+        label: Pagina About us (chi siamo)
+        file: content/about.json
+        fields:
+          - {name: title, label: "Titolo nella scheda del browser", widget: string}
+          - {name: description, label: "Descrizione breve per Google (una frase)", widget: text}
+          - {name: heading, label: "Titolo grande", widget: string}
+          - {name: intro, label: "Testo sotto il titolo", widget: text, hint: "Due frasi: cosa fa il progetto e da quando esiste."}
+          - label: "Storia"
+            name: history
+            widget: object
+            fields:
+              - {name: heading, label: "Titolo", widget: string}
+              - {name: paragraphs, label: "Paragrafi", label_singular: "paragrafo", widget: list, field: {name: text, label: "Paragrafo", widget: text}}
+          - label: "Per cosa lavoriamo"
+            name: aims
+            widget: object
+            fields:
+              - {name: heading, label: "Titolo", widget: string}
+              - {name: text, label: "Testo", widget: text}
+          - label: "Come è organizzato il lavoro"
+            name: sections
+            widget: object
+            fields:
+              - {name: heading, label: "Titolo", widget: string}
+              - {name: intro, label: "Testo sotto il titolo", widget: text}
+              - label: "Servizi"
+                label_singular: "servizio"
+                name: items
+                widget: list
+                fields:
+                  - {name: name, label: "Nome", widget: string}
+                  - {name: text, label: "Cosa fa", widget: text, hint: "Una frase."}
+          - label: "Il nostro staff"
+            name: team
+            widget: object
+            collapsed: false
+            fields:
+              - {name: heading, label: "Titolo", widget: string}
+              - {name: intro, label: "Testo sotto il titolo", widget: text}
+              - label: "Persone"
+                label_singular: "persona"
+                name: people
+                widget: list
+                required: false
+                hint: "Aggiungi una persona solo se è d'accordo a comparire sul sito con nome e foto."
+                fields:
+                  - {name: name, label: "Nome e cognome", widget: string}
+                  - {name: role, label: "Ruolo", widget: string, hint: "In inglese, per esempio: Head of Department, Social worker, Teacher at Nkwazi."}
+                  - {name: photo, label: "Foto", widget: image, required: false, hint: "Foto verticale del viso, con la persona d'accordo."}
+          - label: "Con chi lavoriamo"
+            name: partners
+            widget: object
+            fields:
+              - {name: heading, label: "Titolo", widget: string}
+              - {name: items, label: "Partner", label_singular: "partner", widget: list, field: {name: name, label: "Nome", widget: string}}
+          - label: "Dati legali"
+            name: legal
+            widget: object
+            fields:
+              - {name: heading, label: "Titolo", widget: string}
+              - label: "Righe"
+                label_singular: "riga"
+                name: rows
+                widget: list
+                fields:
+                  - {name: label, label: "Voce", widget: string}
+                  - {name: value, label: "Valore", widget: string}
+      - name: transparency
+        label: Pagina Transparency (report e bilanci)
+        file: content/transparency.json
+        fields:
+          - {name: title, label: "Titolo nella scheda del browser", widget: string}
+          - {name: description, label: "Descrizione breve per Google (una frase)", widget: text}
+          - {name: heading, label: "Titolo grande", widget: string}
+          - {name: intro, label: "Testo sotto il titolo", widget: text}
+          - label: "Numeri dell'anno"
+            name: numbers
+            widget: object
+            fields:
+              - {name: heading, label: "Titolo", widget: string, hint: "Per esempio: Our work in 2025."}
+              - label: "Numeri"
+                label_singular: "numero"
+                name: items
+                widget: list
+                fields:
+                  - {name: value, label: "Numero", widget: string}
+                  - {name: label, label: "Cosa conta", widget: string, hint: "Chi o cosa, e dove."}
+              - {name: source, label: "Fonte dei numeri", widget: text}
+          - label: "Documenti"
+            name: documents
+            widget: object
+            collapsed: false
+            fields:
+              - {name: heading, label: "Titolo", widget: string}
+              - label: "Documenti"
+                label_singular: "documento"
+                name: items
+                widget: list
+                required: false
+                hint: "Carica il PDF e scrivi anno e tipo. L'ordine sul sito va dal più recente."
+                fields:
+                  - {name: title, label: "Titolo del documento", widget: string, hint: "In inglese, per esempio: Annual report 2025."}
+                  - {name: year, label: "Anno", widget: number, value_type: int, min: 1997, max: 2100}
+                  - {name: kind, label: "Tipo", widget: select, options: ["Annual report", "Financial statements", "Registration", "Policy"]}
+                  - {name: language, label: "Lingua", widget: select, options: ["English", "Italian"], required: false}
+                  - {name: file, label: "File PDF", widget: file, media_folder: /media/documents, public_folder: /media/documents}
+                  - {name: note, label: "Nota breve", widget: string, required: false}
+              - {name: empty, label: "Testo mostrato finché non c'è nessun documento", widget: text}
+          - label: "Chiedere un documento"
+            name: ask
+            widget: object
+            fields:
+              - {name: heading, label: "Titolo", widget: string}
+              - {name: text, label: "Testo", widget: text}
       - name: settings
         label: Contatti e link (in tutte le pagine)
         file: content/settings.json

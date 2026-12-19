@@ -22,6 +22,8 @@ PAGES = [
     # (content file, template, output file)
     ("home.json", "home.html", "index.html"),
     ("donate.json", "donate.html", "donate/index.html"),
+    ("about.json", "about.html", "about/index.html"),
+    ("transparency.json", "transparency.html", "transparency/index.html"),
 ]
 
 

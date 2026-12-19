@@ -1,0 +1,90 @@
+{
+  "title": "About us - Cicetekelo Youth Project",
+  "description": "Who runs the Cicetekelo Youth Project in Ndola, Zambia: history, aims, how the work is organised, partners and legal details.",
+  "heading": "Who we are",
+  "intro": "The Cicetekelo Youth Project works in Ndola with children and young people who live on the street, and with their families. It began in 1997 as a project of the Pope John XXIII Community, and since 2008 it has been a Zambian non-profit company, Cicetekelo Youth Project Limited.",
+  "history": {
+    "heading": "Our history",
+    "paragraphs": [
+      "In 1997, members of the Pope John XXIII Community took in 33 boys who were living on a dump in a poor area of Ndola. In the following years the project opened the Luigi Drop-in Centre for children on the street, the Minsundu Centre for those who decide to leave it, and the Nkwazi Children Centre with its community school.",
+      "On 4 June 2008, the project was incorporated in Zambia as Cicetekelo Youth Project Limited, and in December 2025 it was registered with the NGO Registration Board. The Pope John XXIII Community, an Italian Catholic association present in Zambia since 1985, still supports the project with volunteers and fundraising."
+    ]
+  },
+  "aims": {
+    "heading": "What we work for",
+    "text": "We work for a Zambia where every child grows up in a family, safe, loved and respected. With education, care and support for their families, we help street children, orphans and other vulnerable children recover their dignity, and we speak up for the rights of children who live or work on the street."
+  },
+  "sections": {
+    "heading": "How the work is organised",
+    "intro": "Besides the three centres, the project runs services that follow each child wherever he or she lives.",
+    "items": [
+      {
+        "name": "Family Section",
+        "text": "Visits children and their families at home, prepares each return and keeps following the family afterwards."
+      },
+      {
+        "name": "School Section",
+        "text": "Pays school fees, uniforms and shoes for children in government and private schools, and visits them at school."
+      },
+      {
+        "name": "Counselling",
+        "text": "Individual and group sessions for children and young people at the centres."
+      },
+      {
+        "name": "Skills Training Centre",
+        "text": "Two-year TEVETA courses in agriculture, mechanics and carpentry at Minsundu, with a placement in the second year."
+      },
+      {
+        "name": "Sports",
+        "text": "Football, basketball, netball, volleyball and table tennis at the Cicetekelo sports centre, which is open to the community too."
+      },
+      {
+        "name": "Health Post",
+        "text": "Run with the Ministry of Health and open to families from the surrounding area."
+      }
+    ]
+  },
+  "team": {
+    "heading": "Our team",
+    "intro": "Zambian social workers, teachers, educators, coaches and cooks work in the centres every day, together with Italian volunteers of the White Helmets civil service.",
+    "people": []
+  },
+  "partners": {
+    "heading": "Who we work with",
+    "items": [
+      "Pope John XXIII Community (Association Pope John 23rd Zambia)",
+      "Children in Need Network (CHIN) Zambia",
+      "Ministry of Education",
+      "Ministry of Health",
+      "Department of Social Welfare",
+      "TEVETA (Technical Education, Vocational and Entrepreneurship Training Authority)",
+      "Zambia Association of Sisterhoods, which supports the SILC savings groups at Nkwazi",
+      "Gruppo Famiglie di Bentivoglio and Noi con l'Africa APS, Italy"
+    ]
+  },
+  "legal": {
+    "heading": "Legal details",
+    "rows": [
+      {
+        "label": "Name",
+        "value": "Cicetekelo Youth Project Limited"
+      },
+      {
+        "label": "Incorporated",
+        "value": "4 June 2008, Patents and Companies Registration Agency (PACRA)"
+      },
+      {
+        "label": "NGO registration",
+        "value": "RNGO 101/2748/2025, 22 December 2025"
+      },
+      {
+        "label": "Director",
+        "value": "Stefano Maradini"
+      },
+      {
+        "label": "Address",
+        "value": "745 Minsundu Road, P.O. Box 72055, Ndola, Zambia"
+      }
+    ]
+  }
+}

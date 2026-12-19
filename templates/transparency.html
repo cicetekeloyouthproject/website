@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+{% block main %}
+<section class="page-head">
+  <div class="wrap">
+    <h1>{{ page.heading }}</h1>
+    <p class="lead">{{ page.intro }}</p>
+  </div>
+</section>
+<div class="chitenge" aria-hidden="true"></div>
+
+<section class="wrap block" aria-labelledby="numbers-h">
+  <h2 id="numbers-h">{{ page.numbers.heading }}</h2>
+  <ul class="figures">
+    {% for n in page.numbers['items'] %}
+    <li class="figure"><span class="figure__value">{{ n.value }}</span><span class="figure__label">{{ n.label }}</span></li>
+    {% endfor %}
+  </ul>
+  <p class="note">{{ page.numbers.source }}</p>
+</section>
+
+<section class="band" id="documents" aria-labelledby="docs-h">
+  <div class="wrap">
+    <h2 id="docs-h">{{ page.documents.heading }}</h2>
+    {% set docs = page.documents['items']|sort(attribute='year', reverse=True) %}
+    {% if docs %}
+    <ul class="docs">
+      {% for d in docs %}
+      <li class="doc">
+        <span class="doc__year">{{ d.year }}</span>
+        <span class="doc__body"><a href="{{ root }}{{ d.file.lstrip('/') }}">{{ d.title }}</a>
+          <span class="doc__meta">{{ d.kind }}{% if d.language %}, {{ d.language }}{% endif %}, PDF</span>
+          {% if d.note %}<span class="doc__note">{{ d.note }}</span>{% endif %}</span>
+      </li>
+      {% endfor %}
+    </ul>
+    {% else %}
+    <p class="lead">{{ page.documents.empty }}</p>
+    {% endif %}
+  </div>
+</section>
+
+<section class="wrap block" aria-labelledby="ask-h">
+  <h2 id="ask-h">{{ page.ask.heading }}</h2>
+  <p class="lead">{{ page.ask.text }}</p>
+  {% if site.email %}<a class="btn btn--outline" href="mailto:{{ site.email }}">Write to {{ site.email }}</a>
+  {% else %}<a class="btn btn--outline" href="{{ site.facebook }}">Write to us on Facebook</a>{% endif %}
+</section>
+{% endblock %}

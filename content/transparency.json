@@ -1,0 +1,45 @@
+{
+  "title": "Transparency - Cicetekelo Youth Project",
+  "description": "Annual reports, accounts and registration documents of the Cicetekelo Youth Project, Ndola, Zambia.",
+  "heading": "Transparency",
+  "intro": "This page collects what we did each year, how we are registered and how we use the money we receive, so that donors and partners can check our work.",
+  "numbers": {
+    "heading": "Our work in 2025",
+    "items": [
+      {
+        "value": "320",
+        "label": "children and young people met by the Luigi Drop-in Centre, on the street and at the day centre"
+      },
+      {
+        "value": "128",
+        "label": "children and young people at the Minsundu Centre, residents and non-residents"
+      },
+      {
+        "value": "144",
+        "label": "pupils at the Cicetekelo Community School in Nkwazi"
+      },
+      {
+        "value": "197",
+        "label": "children followed by the School Section in government and private schools"
+      },
+      {
+        "value": "145",
+        "label": "children and young people whose families the Family Section followed"
+      },
+      {
+        "value": "500+",
+        "label": "people fed every day in the project's canteens, in 2026"
+      }
+    ],
+    "source": "Source: annual report 2025 of the Association Pope John 23rd Zambia. The number of people fed every day was published by the Pope John XXIII Community in February 2026. The figures for 2026 will be added when the year closes."
+  },
+  "documents": {
+    "heading": "Documents",
+    "items": [],
+    "empty": "We are preparing the documents for this page. Until then, write to us and we will send you our latest annual report and our registration certificates."
+  },
+  "ask": {
+    "heading": "Ask us",
+    "text": "If you need a document that is not on this page, such as a budget for a grant proposal, write to us and we will send it."
+  }
+}

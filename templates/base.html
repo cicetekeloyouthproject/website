@@ -25,8 +25,8 @@
     <nav class="nav" id="nav" aria-label="Main">
       <a href="{{ root }}index.html#path">The path</a>
       <a href="{{ root }}index.html#centres">Centres</a>
-      <a href="{{ root }}index.html#enterprises">Social enterprises</a>
-      <a href="{{ root }}index.html#story">Stories</a>
+      <a href="{{ root }}about/index.html"{% if path == "/about/" %} aria-current="page"{% endif %}>About us</a>
+      <a href="{{ root }}transparency/index.html"{% if path == "/transparency/" %} aria-current="page"{% endif %}>Transparency</a>
     </nav>
     <a class="btn btn--red top__donate" href="{{ root }}donate/index.html"{% if path == "/donate/" %} aria-current="page"{% endif %}>Donate</a>
     <button class="menu" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu">
@@ -52,6 +52,8 @@
       </div>
     </div>
     <ul class="foot__links">
+      <li><a href="{{ root }}about/index.html">About us</a></li>
+      <li><a href="{{ root }}transparency/index.html">Transparency</a></li>
       <li><a href="{{ root }}donate/index.html">Donate</a></li>
       <li><a href="{{ site.facebook }}">Facebook</a></li>
       <li><a href="{{ site.instagram }}">Instagram</a></li>

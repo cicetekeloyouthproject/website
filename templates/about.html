@@ -1,0 +1,65 @@
+{% extends "base.html" %}
+{% block main %}
+<section class="page-head">
+  <div class="wrap">
+    <h1>{{ page.heading }}</h1>
+    <p class="lead">{{ page.intro }}</p>
+  </div>
+</section>
+<div class="chitenge" aria-hidden="true"></div>
+
+<div class="wrap prose-cols">
+  <section aria-labelledby="history-h">
+    <h2 id="history-h">{{ page.history.heading }}</h2>
+    {% for p in page.history.paragraphs %}<p>{{ p }}</p>{% endfor %}
+  </section>
+  <section aria-labelledby="aims-h">
+    <h2 id="aims-h">{{ page.aims.heading }}</h2>
+    <p>{{ page.aims.text }}</p>
+  </section>
+</div>
+
+<section class="band" aria-labelledby="sections-h">
+  <div class="wrap">
+    <h2 id="sections-h">{{ page.sections.heading }}</h2>
+    <p class="lead">{{ page.sections.intro }}</p>
+    <ul class="units">
+      {% for s in page.sections['items'] %}
+      <li class="unit"><h3>{{ s.name }}</h3><p>{{ s.text }}</p></li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="wrap block" aria-labelledby="team-h">
+  <h2 id="team-h">{{ page.team.heading }}</h2>
+  <p class="lead">{{ page.team.intro }}</p>
+  {% if page.team.people %}
+  <ul class="team">
+    {% for m in page.team.people %}
+    <li class="person">
+      {% if m.photo %}{% set p = photo(m.photo) %}<img src="{{ root }}{{ p.src }}" srcset="{{ p.srcset }}" sizes="(min-width: 900px) 22vw, 45vw" width="{{ p.width }}" height="{{ p.height }}" alt="{{ m.name }}" loading="lazy" decoding="async">{% endif %}
+      <p class="person__name">{{ m.name }}</p>
+      <p class="person__role">{{ m.role }}</p>
+    </li>
+    {% endfor %}
+  </ul>
+  {% endif %}
+</section>
+
+<div class="wrap two-cols block">
+  <section aria-labelledby="partners-h">
+    <h2 id="partners-h">{{ page.partners.heading }}</h2>
+    <ul class="plain-list">
+      {% for p in page.partners['items'] %}<li>{{ p }}</li>{% endfor %}
+    </ul>
+  </section>
+  <section aria-labelledby="legal-h">
+    <h2 id="legal-h">{{ page.legal.heading }}</h2>
+    <dl class="facts">
+      {% for r in page.legal.rows %}<dt>{{ r.label }}</dt><dd>{{ r.value }}</dd>{% endfor %}
+    </dl>
+    <a class="btn btn--outline" href="{{ root }}transparency/index.html">Reports and accounts</a>
+  </section>
+</div>
+{% endblock %}
