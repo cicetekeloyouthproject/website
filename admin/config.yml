@@ -256,6 +256,21 @@ collections:
                   - {name: name, label: "Nome", widget: string}
                   - {name: logo, label: "Logo ufficiale", widget: image, required: false, media_folder: /media/logos, public_folder: /media/logos, hint: "Solo il file ufficiale. Senza logo il sito mostra il nome."}
                   - {name: link, label: "Sito", widget: string, required: false}
+          - label: "Altri progetti della Papa Giovanni in Zambia"
+            name: sister_projects
+            widget: object
+            hint: "Progetti dell'APG23 che non fanno parte del CYP (disabilità, Rainbow, Muchinga)."
+            fields:
+              - {name: heading, label: "Titolo", widget: string}
+              - {name: intro, label: "Testo sotto il titolo", widget: text}
+              - label: "Progetti"
+                label_singular: "progetto"
+                name: items
+                widget: list
+                summary: "{{fields.name}}"
+                fields:
+                  - {name: name, label: "Nome", widget: string}
+                  - {name: text, label: "Cosa fa", widget: text}
           - label: "Dati legali"
             name: legal
             widget: object

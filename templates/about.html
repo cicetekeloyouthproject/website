@@ -72,6 +72,18 @@
   </ul>
 </section>
 
+{% if page.sister_projects %}
+<section class="wrap block" aria-labelledby="sister-h">
+  <h2 id="sister-h">{{ page.sister_projects.heading }}</h2>
+  <p class="lead">{{ page.sister_projects.intro }}</p>
+  <ul class="units units--plain">
+    {% for s in page.sister_projects['items'] %}
+    <li class="unit"><h3>{{ s.name }}</h3><p>{{ s.text }}</p></li>
+    {% endfor %}
+  </ul>
+</section>
+{% endif %}
+
 <section class="wrap block legal" aria-labelledby="legal-h">
   <h2 id="legal-h">{{ page.legal.heading }}</h2>
   <dl class="facts">

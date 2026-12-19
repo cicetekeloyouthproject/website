@@ -61,21 +61,21 @@
       {
         "name": "Luigi Drop-in Centre",
         "colour": "luigi",
-        "text": "A day centre for children who live and work on the streets of Ndola, and the base for the day and night street rounds. In 2025, it worked with 320 children.",
+        "text": "A day centre for children who live and work on the streets of Ndola, and the base for the day and night street rounds. In 2025, it worked with 320 children, and staff met more girls on the street than in past years, as well as cases of early pregnancy, child marriage and glue and marijuana use.",
         "photo": "/media/centre-luigi.jpg",
         "photo_alt": "Children drawing at a table with a staff member at the Luigi Drop-in Centre"
       },
       {
         "name": "Minsundu Centre",
         "colour": "minsundu",
-        "text": "The Children Section is a temporary home for children who have just left the street. The Youth Centre hosts young people over 16, residents and non-residents, and the Skills Training Centre. In 2025, Minsundu counted 128 children and young people.",
+        "text": "The Children Section is a temporary home for children who have just left the street. The Youth Centre hosts young people over 16, residents and non-residents, and the Skills Training Centre. Staff of the Family and School Sections follow each child, at school and at home. In 2025, Minsundu counted 128 children and young people.",
         "photo": "/media/centre-minsundu.jpg",
         "photo_alt": "Residents of Minsundu in the winter jackets given to each of them in June 2026"
       },
       {
         "name": "Nkwazi Children Centre",
         "colour": "nkwazi",
-        "text": "A day centre in Nkwazi Overspill for children who have left the street and for vulnerable children and orphans from the nearby compounds. It runs the Cicetekelo Community School, which stays open at weekends.",
+        "text": "A day centre in Nkwazi Overspill for children who have left the street and for vulnerable children and orphans from the nearby compounds. It runs the Cicetekelo Community School, from early childhood education to grade 7, which stays open at weekends, and it is the meeting point for our young people who attend government secondary schools.",
         "photo": "/media/centre-nkwazi.jpg",
         "photo_alt": "Pupils at their desks in a classroom of the Nkwazi Children Centre"
       }
@@ -83,7 +83,7 @@
   },
   "enterprises": {
     "heading": "Gigibontà and the Cicetekelo Social Farm",
-    "text": "Gigibontà makes gelato in Ndola with fresh local fruit. The Cicetekelo Social Farm keeps goats and grows maize for our kitchens, which feed more than 500 people a day across the project. In 2026, a container brought the farm a tractor and a seeder, paid for by the Gruppo Famiglie di Bentivoglio and Noi con l'Africa APS.",
+    "text": "The Pope John XXIII Community opened Gigibontà in Ndola in 2011, as part of the Cicetekelo Youth Project. It makes gelato with fresh local fruit, coffee and pastries, sells them at Kansenshi Mall and Jacaranda Mall in Ndola and at Mukuba Mall in Kitwe, and employs young people from the project. The Cicetekelo Social Farm raises goats and other livestock, produces milk and meat and grows maize and vegetables, mostly for our kitchens, which feed more than 500 people a day across the project, and sells the rest. In 2026, a container brought the farm a tractor and a seeder, paid for by the Gruppo Famiglie di Bentivoglio and Noi con l'Africa APS.",
     "photo": "/media/farm-goats.jpg",
     "photo_alt": "A herder walking behind a flock of goats at the Cicetekelo Social Farm",
     "link": "https://www.instagram.com/gigibonta_zambia/",

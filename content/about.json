@@ -2,7 +2,7 @@
   "title": "About us - Cicetekelo Youth Project",
   "description": "Who runs the Cicetekelo Youth Project in Ndola, Zambia: history, aims, how the work is organised, partners and legal details.",
   "heading": "Who we are",
-  "intro": "The Cicetekelo Youth Project works in Ndola with children and young people who live on the street, and with their families. It began in 1997 as a project of the Pope John XXIII Community, and since 2008 it has been a Zambian non-profit company, Cicetekelo Youth Project Limited.",
+  "intro": "The Cicetekelo Youth Project works in Ndola with children and young people who live on the street, and with their families. The name Cicetekelo means hope. The project began in 1997 as a project of the Pope John XXIII Community, and since 2008 it has been a Zambian non-profit company, Cicetekelo Youth Project Limited.",
   "history": {
     "heading": "Our history",
     "paragraphs": [
@@ -12,11 +12,11 @@
   },
   "aims": {
     "heading": "What we work for",
-    "text": "We work for a Zambia where every child grows up in a family, safe, loved and respected. With education, care and support for their families, we help street children, orphans and other vulnerable children recover their dignity, and we speak up for the rights of children who live or work on the street."
+    "text": "We work for a Zambia where every child grows up in a family, safe, loved and respected. With education, care and support for their families, we help street children, orphans and other vulnerable children recover their dignity, and we speak up for the rights of children who live or work on the street. We respond to urgent situations and work on prevention at the same time, so that each child has support that lasts over the years and not only help in an emergency."
   },
   "sections": {
     "heading": "How the work is organised",
-    "intro": "Besides the three centres, the project runs services that follow each child wherever he or she lives.",
+    "intro": "Besides the three centres, the project runs services that follow each child wherever he or she lives. A child uses the services he or she needs at that moment, and they do not form a fixed sequence. In each centre, educators, teachers, coaches and volunteers work together as one team, and they work with the local social welfare services.",
     "items": [
       {
         "name": "Family Section",
@@ -112,6 +112,32 @@
         "name": "TEVETA (Technical Education, Vocational and Entrepreneurship Training Authority)",
         "logo": "/media/logos/teveta.jpg",
         "link": "https://www.teveta.org.zm"
+      }
+    ]
+  },
+  "sister_projects": {
+    "heading": "Other projects of the Pope John XXIII Community in Zambia",
+    "intro": "The Pope John XXIII Community runs other projects in Ndola, with their own staff and aims. We work alongside them, for example in joint training for teachers and in support for young mothers who once lived on the street.",
+    "items": [
+      {
+        "name": "Holy Family Special School",
+        "text": "A school for children with disabilities, run with the Ndola District Education Board. It offers early intervention and basic education, with literacy, numeracy, music, sport and self-care."
+      },
+      {
+        "name": "Ukubalula Training Centre",
+        "text": "A vocational centre registered with TEVETA for young people with disabilities aged 16 and over, with three-year courses in agriculture and home economics."
+      },
+      {
+        "name": "Mary Christine Day Centre",
+        "text": "A day centre for adults with disabilities, who farm the land together and receive personal support, while staff help their families and carers."
+      },
+      {
+        "name": "Rainbow Project",
+        "text": "Works in the communities of Ndola with community schools, food support for elderly people and health awareness. In August 2025, its teachers and those of the Cicetekelo Community School followed a literacy workshop together."
+      },
+      {
+        "name": "Muchinga Project",
+        "text": "Since May 2026, it has helped ten families start their own small businesses: five young mothers who once came to the Luigi Drop-in Centre and five young women with disabilities who trained at Ukubalula. They followed a five-day course on parenting and business, then bought their first stock with the project staff, who have visited each family every two weeks since September."
       }
     ]
   },
