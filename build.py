@@ -7,6 +7,7 @@ Templates live in templates/ (Jinja2). Styles and fonts live in assets/.
 Run:  pip install -r requirements.txt && python build.py
 Then open _site/index.html, or serve it:  python -m http.server -d _site
 """
+import hashlib
 import json
 import shutil
 from pathlib import Path
@@ -79,6 +80,11 @@ def main():
 
     env = Environment(loader=FileSystemLoader(ROOT / "templates"), autoescape=select_autoescape())
     env.globals["photo"] = photo
+    # Changes when site.css or site.js change, so browsers fetch the new files instead of an old cached copy.
+    digest = hashlib.sha1()
+    for f in ("site.css", "site.js"):
+        digest.update((ROOT / "assets" / f).read_bytes())
+    env.globals["asset_v"] = digest.hexdigest()[:10]
     settings = load("settings.json")
     for content_file, template, out_file in PAGES:
         page = load(content_file)
