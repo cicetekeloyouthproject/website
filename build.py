@@ -66,6 +66,25 @@ def photo(path):
     return info
 
 
+def link_label(url):
+    """Words for a link to a story, from the site it points to."""
+    host = (url or "").split("//")[-1].split("/")[0].lower()
+    if "semprenews" in host:
+        return "Read on Sempre News"
+    if "instagram" in host:
+        return "See it on Instagram"
+    if "facebook" in host:
+        return "See it on Facebook"
+    return "Read the full story"
+
+
+def long_date(iso):
+    """'2025-08-16' -> '16 August 2025'."""
+    import datetime
+    d = datetime.date.fromisoformat(iso)
+    return f"{d.day} {d:%B %Y}"
+
+
 def main():
     if OUT.exists():
         shutil.rmtree(OUT)
@@ -86,6 +105,11 @@ def main():
         digest.update((ROOT / "assets" / f).read_bytes())
     env.globals["asset_v"] = digest.hexdigest()[:10]
     settings = load("settings.json")
+    press = load("press.json")
+    press["items"] = sorted(press["items"], key=lambda i: i["date"], reverse=True)
+    env.globals["press"] = press
+    env.filters["link_label"] = link_label
+    env.filters["long_date"] = long_date
     for content_file, template, out_file in PAGES:
         page = load(content_file)
         root = "../" * out_file.count("/")

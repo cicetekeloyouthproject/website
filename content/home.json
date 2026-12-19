@@ -87,11 +87,45 @@
     "photo": "/media/farm-goats.jpg",
     "photo_alt": "A herder walking behind a flock of goats at the Cicetekelo Social Farm"
   },
-  "story": {
-    "quote": "Anthony was eight when he lived on the street, looking for food and for someone to be with. After he met the Cicetekelo Youth Project, he found protection and went back to school. Today, he attends secondary school and wants to become a surgeon.",
-    "source": "From an article by Chiara Franchini in Sempre News, July 2026",
-    "link": "https://www.instagram.com/p/DafDaCaDJCW/",
-    "link_text": "Read Anthony's story"
+  "stories": {
+    "heading": "Stories from Cicetekelo",
+    "items": [
+      {
+        "name": "Anthony",
+        "text": "Anthony was eight when he lived on the street, looking for food and for someone to be with. After he met the Cicetekelo Youth Project, he found protection and went back to school. Today, he attends secondary school and wants to become a surgeon.",
+        "quote": "",
+        "source": "From an article by Chiara Franchini in Sempre News, July 2026",
+        "link": "https://www.semprenews.it/news/Adozione-a-distanza-in-Zambia-quando-la-strada-non-e-lultima-parola.html"
+      },
+      {
+        "name": "Gerard Banda",
+        "text": "Gerard was living on the street when he came to the Cicetekelo Youth Project on 1 January 1999, and about 30 boys were already there. At the centre he learned to use technology and to sculpt, and today he is the father of six children.",
+        "quote": "I learned how to build a better life.",
+        "source": "From \"Voices from Zambia\" by Chiara Bonetto, Sempre News, August 2025",
+        "link": "https://www.semprenews.it/news/Voices-from-Zambia.html"
+      },
+      {
+        "name": "Felix Simwanda",
+        "text": "Felix joined the Nkwazi project in 2002, when a Cicetekelo teacher, Mr Bwalya, brought him in while his family was going through hard times. With psychological support and encouragement he finished his studies, and for more than ten years he has worked at the Gigibontà ice cream parlour in Ndola, which lets him support himself.",
+        "quote": "It has given me the tools to overcome challenges.",
+        "source": "From \"Voices from Zambia\" by Chiara Bonetto, Sempre News, August 2025",
+        "link": "https://www.semprenews.it/news/Voices-from-Zambia.html"
+      },
+      {
+        "name": "Chiwala Watson",
+        "text": "Chiwala studied at the Cicetekelo community school from when he was a boy until he completed secondary school, and took part in the project's training courses and workshops. After his studies he stayed with the project, where he now works as a basketball coach.",
+        "quote": "I will always be by the side of the children of Zambia.",
+        "source": "From \"Voices from Zambia\" by Chiara Bonetto, Sempre News, August 2025",
+        "link": "https://www.semprenews.it/news/Voices-from-Zambia.html"
+      },
+      {
+        "name": "Tumbe Chisenga",
+        "text": "Tumbe started at the Cicetekelo centre in Nkwazi in 1999, where he attended lessons and learned crafts; the first thing he made was a wooden mask. In 2009, he obtained his secondary school diploma. Today, he works, and he is married and the father of three.",
+        "quote": "They gave me an education, a job, and today I am a worker.",
+        "source": "From \"Voices from Zambia\" by Chiara Bonetto, Sempre News, August 2025",
+        "link": "https://www.semprenews.it/news/Voices-from-Zambia.html"
+      }
+    ]
   },
   "latest": {
     "heading": "This year at Cicetekelo",

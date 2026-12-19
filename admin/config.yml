@@ -85,14 +85,25 @@ collections:
               - {name: text, label: "Testo", widget: text}
               - {name: photo, label: "Foto", widget: image}
               - {name: photo_alt, label: "Cosa mostra la foto", widget: string}
-          - label: "Storia"
-            name: story
+              - {name: link, label: "Link al sito di Gigibontà (facoltativo)", widget: string, required: false, hint: "Per esempio https://gigibonta.cicetekelo.org quando sarà attivo."}
+              - {name: link_text, label: "Parole del pulsante", widget: string, required: false, hint: "Se resta vuoto: Visit Gigibontà"}
+          - label: "Storie (scorrono in orizzontale)"
+            name: stories
             widget: object
             fields:
-              - {name: quote, label: "La storia in due o tre frasi", widget: text, hint: "Chi è, cosa gli è successo, cosa ha fatto il progetto, cosa fa oggi. Solo fatti detti dalla fonte."}
-              - {name: source, label: "Da dove viene", widget: string, hint: "Per esempio: From an article by Chiara Franchini in Sempre News, July 2026"}
-              - {name: link, label: "Link alla storia completa", widget: string, required: false}
-              - {name: link_text, label: "Parole del link", widget: string, required: false}
+              - {name: heading, label: "Titolo", widget: string}
+              - label: "Storie"
+                label_singular: "storia"
+                name: items
+                widget: list
+                summary: "{{fields.name}}"
+                hint: "La prima della lista è quella che si vede per prima. Trascina per cambiare l'ordine."
+                fields:
+                  - {name: name, label: "Nome", widget: string, hint: "Solo il nome per i minori. Nome e cognome solo per adulti che hanno già raccontato la loro storia in pubblico."}
+                  - {name: text, label: "La storia in due o tre frasi", widget: text, hint: "Chi è, dove l'abbiamo incontrato, cosa ha fatto il progetto, cosa fa oggi. Solo fatti detti dalla fonte."}
+                  - {name: quote, label: "Una frase sua, tra virgolette (facoltativa)", widget: string, required: false, hint: "Copiata uguale dalla fonte, al massimo 15 parole."}
+                  - {name: source, label: "Da dove viene", widget: string, hint: "Per esempio: From an article by Chiara Franchini in Sempre News, July 2026"}
+                  - {name: link, label: "Link al post o all'articolo", widget: string, required: false, hint: "Incolla l'indirizzo del post Instagram o Facebook o dell'articolo di Sempre News. Il sito scrive da solo Read on Sempre News, See it on Instagram o See it on Facebook."}
           - label: "Foto di quest'anno"
             name: latest
             widget: object
@@ -148,6 +159,23 @@ collections:
             fields:
               - {name: heading, label: "Titolo", widget: string}
               - {name: text, label: "Testo", widget: text}
+      - name: press
+        label: Articoli di Sempre News (si aggiornano da soli)
+        file: content/press.json
+        fields:
+          - {name: heading, label: "Titolo", widget: string}
+          - {name: note, label: "Nota sotto la lista", widget: text}
+          - label: "Articoli"
+            label_singular: "articolo"
+            name: items
+            widget: list
+            summary: "{{fields.date}} {{fields.title}}"
+            hint: "Ogni giorno il sito legge Sempre News e aggiunge gli articoli che parlano del Cicetekelo. Qui puoi toglierne uno o aggiungerne uno a mano. In home si vedono i cinque più recenti."
+            fields:
+              - {name: title, label: "Titolo", widget: string}
+              - {name: link, label: "Link", widget: string}
+              - {name: date, label: "Data", widget: datetime, format: "YYYY-MM-DD", date_format: "DD/MM/YYYY", time_format: false}
+              - {name: language, label: "Lingua", widget: select, options: [{label: "Italiano", value: it}, {label: "Inglese", value: en}], default: it}
       - name: about
         label: Pagina About us (chi siamo)
         file: content/about.json

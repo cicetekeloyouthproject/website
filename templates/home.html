@@ -58,15 +58,45 @@
   <div class="split__body">
     <h2 id="ent-h">{{ page.enterprises.heading }}</h2>
     <p>{{ page.enterprises.text }}</p>
+    {% if page.enterprises.link %}<a class="btn btn--outline split__btn" href="{{ page.enterprises.link }}">{{ page.enterprises.link_text or "Visit Gigibontà" }}</a>{% endif %}
   </div>
 </section>
 
-<section class="story" id="story" aria-label="A story">
-  <figure class="wrap story__inner">
-    <div class="story__text"><p>{{ page.story.quote }}</p></div>
-    <figcaption>{{ page.story.source }}</figcaption>
-    {% if page.story.link %}<a class="story__link" href="{{ page.story.link }}">{{ page.story.link_text }}</a>{% endif %}
-  </figure>
+<section class="story" id="stories" aria-labelledby="stories-h">
+  <div class="wrap">
+    <div class="stories__head">
+      <h2 id="stories-h">{{ page.stories.heading }}</h2>
+      {% if page.stories['items']|length > 1 %}
+      <div class="stories__nav" hidden>
+        <button type="button" class="stories__btn" data-dir="-1" aria-label="Previous story" aria-controls="stories-track"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <span class="stories__count" aria-live="polite">1 / {{ page.stories['items']|length }}</span>
+        <button type="button" class="stories__btn" data-dir="1" aria-label="Next story" aria-controls="stories-track"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+      </div>
+      {% endif %}
+    </div>
+    <ol class="stories__track" id="stories-track" tabindex="0" aria-label="Stories. Swipe or use the arrow keys to see the next one.">
+      {% for s in page.stories['items'] %}
+      <li class="slide" aria-label="{{ loop.index }} of {{ loop.length }}: {{ s.name }}">
+        <h3 class="slide__name">{{ s.name }}</h3>
+        <p class="slide__text">{{ s.text }}</p>
+        {% if s.quote %}<blockquote class="slide__quote"><p>“{{ s.quote }}”</p></blockquote>{% endif %}
+        <p class="slide__source">{{ s.source }}</p>
+        {% if s.link %}<a class="story__link" href="{{ s.link }}" rel="noopener">{{ s.link|link_label }}<span class="visually-hidden">: {{ s.name }}</span></a>{% endif %}
+      </li>
+      {% endfor %}
+    </ol>
+    {% if press['items'] %}
+    <div class="press">
+      <h3 class="press__title">{{ press.heading }}</h3>
+      <ul class="press__list">
+        {% for a in press['items'][:5] %}
+        <li><a href="{{ a.link }}" rel="noopener"{% if a.language and a.language != 'en' %} hreflang="{{ a.language }}"{% endif %}>{{ a.title }}</a> <span class="press__meta">{{ a.date|long_date }}{% if a.language == 'it' %}, in Italian{% endif %}</span></li>
+        {% endfor %}
+      </ul>
+      <p class="press__note">{{ press.note }}</p>
+    </div>
+    {% endif %}
+  </div>
 </section>
 
 <section class="latest" aria-labelledby="latest-h">

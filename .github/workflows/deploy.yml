@@ -1,12 +1,15 @@
 # Builds the site from content/ and media/ and publishes it on GitHub Pages (cicetekelo.org).
-# Runs on every change to main, including the ones Claudia makes in the editor at /admin.
+# Runs on every change to main, including the ones Claudia makes in the editor at /admin,
+# and once a day to add new Sempre News articles about the project (scripts/fetch_press.py).
 name: Build and publish the website
 on:
   push:
     branches: [main]
+  schedule:
+    - cron: "0 5 * * *"   # 07:00 in Ndola
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 concurrency:
@@ -22,6 +25,16 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt
+      - name: Add new Sempre News articles about Cicetekelo
+        run: |
+          python scripts/fetch_press.py
+          if ! git diff --quiet content/press.json; then
+            git config user.name "cicetekelo-website-bot"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add content/press.json
+            git commit -m "Sempre News: new articles about Cicetekelo"
+            git pull --rebase origin main && git push origin HEAD:main
+          fi
       - run: python build.py
       - uses: actions/upload-pages-artifact@v3
         with:
