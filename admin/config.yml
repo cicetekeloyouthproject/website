@@ -87,6 +87,16 @@ collections:
               - {name: photo_alt, label: "Cosa mostra la foto", widget: string}
               - {name: link, label: "Link al sito di Gigibontà (facoltativo)", widget: string, required: false, hint: "Per esempio https://gigibonta.cicetekelo.org quando sarà attivo."}
               - {name: link_text, label: "Parole del pulsante", widget: string, required: false, hint: "Se resta vuoto: Visit Gigibontà"}
+              - label: "Contatti (Gigibontà e farm)"
+                label_singular: "contatto"
+                name: contacts
+                widget: list
+                required: false
+                summary: "{{fields.label}}: {{fields.value}}"
+                fields:
+                  - {name: label, label: "Di chi", widget: string}
+                  - {name: value, label: "Email o telefono come si vede", widget: string}
+                  - {name: link, label: "Link", widget: string, required: false, hint: "mailto:indirizzo per un'email, tel:+260... senza spazi per un telefono"}
           - label: "Storie (scorrono in orizzontale)"
             name: stories
             widget: object

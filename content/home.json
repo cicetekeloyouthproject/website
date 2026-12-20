@@ -87,7 +87,24 @@
     "photo": "/media/farm-goats.jpg",
     "photo_alt": "A herder walking behind a flock of goats at the Cicetekelo Social Farm",
     "link": "https://www.instagram.com/gigibonta_zambia/",
-    "link_text": "Gigibontà on Instagram"
+    "link_text": "Gigibontà on Instagram",
+    "contacts": [
+      {
+        "label": "Gigibontà",
+        "value": "gigibonta.zambia@gmail.com",
+        "link": "mailto:gigibonta.zambia@gmail.com"
+      },
+      {
+        "label": "Farm orders",
+        "value": "+260 967 566 462",
+        "link": "tel:+260967566462"
+      },
+      {
+        "label": "Farm orders",
+        "value": "+260 977 682 228",
+        "link": "tel:+260977682228"
+      }
+    ]
   },
   "stories": {
     "heading": "Stories from Cicetekelo",

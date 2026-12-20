@@ -58,6 +58,11 @@
   <div class="split__body">
     <h2 id="ent-h">{{ page.enterprises.heading }}</h2>
     <p>{{ page.enterprises.text }}</p>
+    {% if page.enterprises.contacts %}
+    <dl class="split__contacts">
+      {% for c in page.enterprises.contacts %}<div><dt>{{ c.label }}</dt><dd>{% if c.link %}<a href="{{ c.link }}">{{ c.value }}</a>{% else %}{{ c.value }}{% endif %}</dd></div>{% endfor %}
+    </dl>
+    {% endif %}
     {% if page.enterprises.link %}<a class="btn btn--outline split__btn" href="{{ page.enterprises.link }}">{{ page.enterprises.link_text or "Visit Gigibontà" }}</a>{% endif %}
   </div>
 </section>

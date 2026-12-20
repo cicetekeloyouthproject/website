@@ -244,3 +244,8 @@ a.donor__mark:hover{border-color:var(--red)}
 .legal .facts{max-width:44em}
 .donors--compact .donor{display:flex}.donors--compact .donor__mark{flex:1}
 .split__btn{margin-top:28px}
+.split__contacts{margin-top:24px;display:grid;gap:10px}
+.split__contacts div{display:flex;flex-wrap:wrap;gap:4px 12px}
+.split__contacts dt{font-weight:600;min-width:7.5em}
+.split__contacts dd{margin:0}
+.split__contacts a{color:inherit}
