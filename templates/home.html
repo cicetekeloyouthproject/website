@@ -101,6 +101,9 @@
       <p class="press__note">{{ press.note }}</p>
     </div>
     {% endif %}
+    {% if page.stories.contact_email %}
+    <p class="stories__contact">{{ page.stories.contact_text }} <a href="mailto:{{ page.stories.contact_email }}">{{ page.stories.contact_email }}</a>.</p>
+    {% endif %}
   </div>
 </section>
 

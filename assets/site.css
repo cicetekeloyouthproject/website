@@ -249,3 +249,5 @@ a.donor__mark:hover{border-color:var(--red)}
 .split__contacts dt{font-weight:600;min-width:7.5em}
 .split__contacts dd{margin:0}
 .split__contacts a{color:inherit}
+.stories__contact{margin-top:28px;font-size:15px;color:rgba(255,255,255,.85)}
+.stories__contact a{color:#fff;font-weight:600}

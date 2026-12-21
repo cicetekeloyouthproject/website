@@ -102,6 +102,8 @@ collections:
             widget: object
             fields:
               - {name: heading, label: "Titolo", widget: string}
+              - {name: contact_text, label: "Frase prima dell'email", widget: string, required: false}
+              - {name: contact_email, label: "Email per le storie", widget: string, required: false, hint: "Lasciala vuota per non mostrare la frase."}
               - label: "Storie"
                 label_singular: "storia"
                 name: items
