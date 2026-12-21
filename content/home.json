@@ -2,7 +2,7 @@
   "title": "Cicetekelo Youth Project, Ndola, Zambia",
   "description": "Since 1997, the Cicetekelo Youth Project has worked with children who live on the streets of Ndola, Zambia, through three centres, a community school, a skills training centre and visits to their families.",
   "hero": {
-    "heading": "Since 1997, children from the streets of Ndola have found food, a bed and a school with us.",
+    "heading": "Since 1997, children from the streets of Ndola have found a bed and a school with us.",
     "text": "The project began with 33 boys taken in from a dump in a poor area of Ndola. Today, our staff work from three centres in the city, where they meet children on the street, give them a place to stay, send them to school and visit their families at home.",
     "photo": "/media/hero-nkwazi-group.jpg",
     "photo_alt": "Children of the Nkwazi Children Centre crowd together in front of the camera"
@@ -83,7 +83,7 @@
   },
   "enterprises": {
     "heading": "Gigibontà and the Cicetekelo Social Farm",
-    "text": "The Pope John XXIII Community opened Gigibontà in Ndola in 2011, as part of the Cicetekelo Youth Project. It makes gelato with fresh local fruit, coffee and pastries, sells them at Kansenshi Mall and Jacaranda Mall in Ndola and at Mukuba Mall in Kitwe, and employs young people from the project. The Cicetekelo Social Farm raises goats and other livestock, produces milk and meat and grows maize and vegetables, mostly for our kitchens, which feed more than 500 people a day across the project, and sells the rest. In 2026, a container brought the farm a tractor and a seeder, paid for by the Gruppo Famiglie di Bentivoglio and Noi con l'Africa APS.",
+    "text": "The Pope John XXIII Community opened Gigibontà in Ndola in 2011, as part of the Cicetekelo Youth Project. Gigibontà makes gelato with fresh local fruit, coffee and pastries, and sells them at Kansenshi Mall and Jacaranda Mall in Ndola and at Mukuba Mall in Kitwe. It employs young people from the project. The Cicetekelo Social Farm raises goats and other livestock, produces milk and meat, and grows maize and vegetables. Most of its food goes to our kitchens, which feed more than 500 people a day, and the farm sells the rest. In 2026, a container brought the farm a tractor and a seeder, paid for by the Gruppo Famiglie di Bentivoglio and Noi con l'Africa APS.",
     "photo": "/media/farm-goats.jpg",
     "photo_alt": "A herder walking behind a flock of goats at the Cicetekelo Social Farm",
     "link": "https://www.instagram.com/gigibonta_zambia/",
@@ -91,8 +91,8 @@
     "contacts": [
       {
         "label": "Gigibontà",
-        "value": "gigibonta.zambia@gmail.com",
-        "link": "mailto:gigibonta.zambia@gmail.com"
+        "value": "gigibonta@cicetekelo.org",
+        "link": "mailto:gigibonta@cicetekelo.org"
       },
       {
         "label": "Farm orders",
@@ -159,7 +159,7 @@
         "link": "https://www.semprenews.it/news/Voices-from-Zambia.html"
       }
     ],
-    "contact_text": "Journalists, partners and former residents who want to share a story can write to",
+    "contact_text": "To share a story about the project, write to",
     "contact_email": "stories@cicetekelo.org"
   },
   "latest": {

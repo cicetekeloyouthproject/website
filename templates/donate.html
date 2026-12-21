@@ -29,7 +29,8 @@
     </dl>
     {% else %}
     <p>{{ b.missing }}</p>
-    <a class="btn btn--outline" href="{{ site.facebook }}">Write to us on Facebook</a>
+    {% if site.email %}<a class="btn btn--outline" href="mailto:{{ site.email }}">Write to {{ site.email }}</a>
+    {% else %}<a class="btn btn--outline" href="{{ site.facebook }}">Write to us on Facebook</a>{% endif %}
     {% endif %}
   </section>
 
