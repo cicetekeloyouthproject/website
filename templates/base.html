@@ -8,7 +8,12 @@
 <meta property="og:title" content="{{ page.title }}">
 <meta property="og:description" content="{{ page.description }}">
 {% block og_image %}{% endblock %}
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="{{ root }}assets/icons/icon-96.png" sizes="96x96" type="image/png">
+<link rel="icon" href="{{ root }}assets/icons/icon-192.png" sizes="192x192" type="image/png">
 <link rel="icon" href="{{ root }}assets/seal-red.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{{ root }}assets/icons/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="{{ root }}assets/fonts/ubuntu-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="{{ root }}assets/fonts/open-sans-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{{ root }}assets/site.css?v={{ asset_v }}">
@@ -19,7 +24,7 @@
     "name": site.site_name,
     "legalName": site.legal_name,
     "url": "https://cicetekelo.org/",
-    "logo": "https://cicetekelo.org/assets/seal-red.svg",
+    "logo": "https://cicetekelo.org/assets/icons/logo-600.png",
     "foundingDate": "1997",
     "email": site.email, "telephone": site.phone,
     "address": {"@type": "PostalAddress", "streetAddress": "Plot 746/45 Misundu Road, P.O. Box 72055", "addressLocality": "Ndola", "addressCountry": "ZM"},
