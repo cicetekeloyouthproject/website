@@ -162,6 +162,26 @@
     "contact_text": "To share a story about the project, write to",
     "contact_email": "stories@cicetekelo.org"
   },
+  "sport": {
+    "heading": "Sport",
+    "paragraphs": [
+      "Our coaches train children and young people from all our centres and from the compounds around them, in football, basketball and tennis. Training brings children to the project who would otherwise spend their free time on the street. It also lets our staff stay in touch with young people after they leave our centres. In October 2026, 159 children and young people trained in basketball, 35 of them girls.",
+      "Since 2020, the Sports Section has organised tournaments with outside teams. Our football and basketball teams now play in competitive leagues, and the players of the basketball league team grew up in our centres. Chiwala, a former pupil of our community school, now coaches basketball for the project. In May 2026, one of our tennis players won the national under-12 title."
+    ],
+    "leagues_heading": "Our teams in the leagues",
+    "leagues": [
+      {
+        "team": "Basketball",
+        "league": "League name to come from Pippen"
+      },
+      {
+        "team": "Football",
+        "league": "League name to come from Pippen"
+      }
+    ],
+    "photo": "/media/sports-basket.jpg",
+    "photo_alt": "A basketball team with its coach"
+  },
   "latest": {
     "heading": "This year at Cicetekelo",
     "photos": [
@@ -176,10 +196,6 @@
       {
         "photo": "/media/latest-court.jpg",
         "alt": "The Cicetekelo logo painted on the new basketball court, September 2026"
-      },
-      {
-        "photo": "/media/sports-basket.jpg",
-        "alt": "A basketball team with its coach"
       },
       {
         "photo": "/media/graduation.jpg",

@@ -116,6 +116,25 @@ collections:
                   - {name: quote, label: "Una frase sua, tra virgolette (facoltativa)", widget: string, required: false, hint: "Copiata uguale dalla fonte, al massimo 15 parole."}
                   - {name: source, label: "Da dove viene", widget: string, hint: "Per esempio: From an article by Chiara Franchini in Sempre News, July 2026"}
                   - {name: link, label: "Link al post o all'articolo", widget: string, required: false, hint: "Incolla l'indirizzo del post Instagram o Facebook o dell'articolo di Sempre News. Il sito scrive da solo Read on Sempre News, See it on Instagram o See it on Facebook."}
+          - label: "Sport"
+            name: sport
+            widget: object
+            fields:
+              - {name: heading, label: "Titolo", widget: string}
+              - {name: paragraphs, label: "Paragrafi", label_singular: "paragrafo", widget: list, field: {name: text, label: "Testo", widget: text}}
+              - {name: leagues_heading, label: "Titolo della lista delle squadre", widget: string}
+              - label: "Squadre nelle leghe"
+                label_singular: "squadra"
+                name: leagues
+                widget: list
+                required: false
+                summary: "{{fields.team}}: {{fields.league}}"
+                hint: "Lasciala vuota per non mostrare la lista."
+                fields:
+                  - {name: team, label: "Squadra (per esempio Basketball, men)", widget: string}
+                  - {name: league, label: "Lega", widget: string}
+              - {name: photo, label: "Foto", widget: image}
+              - {name: photo_alt, label: "Cosa si vede nella foto (per chi non vede)", widget: string}
           - label: "Foto di quest'anno"
             name: latest
             widget: object

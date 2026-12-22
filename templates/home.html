@@ -107,6 +107,20 @@
   </div>
 </section>
 
+<section class="split" id="sport" aria-labelledby="sport-h">
+  {{ img(page.sport.photo, page.sport.photo_alt, "(min-width: 900px) 50vw, 100vw", "split__photo") }}
+  <div class="split__body">
+    <h2 id="sport-h">{{ page.sport.heading }}</h2>
+    {% for para in page.sport.paragraphs %}<p>{{ para }}</p>{% endfor %}
+    {% if page.sport.leagues %}
+    <h3 class="split__subhead" style="margin-top:28px">{{ page.sport.leagues_heading }}</h3>
+    <dl class="split__contacts">
+      {% for t in page.sport.leagues %}<div><dt>{{ t.team }}</dt><dd>{{ t.league }}</dd></div>{% endfor %}
+    </dl>
+    {% endif %}
+  </div>
+</section>
+
 <section class="latest" aria-labelledby="latest-h">
   <div class="wrap">
     <div class="latest__head">
