@@ -38,7 +38,7 @@
   <ul class="team">
     {% for m in page.team.people %}
     <li class="person">
-      {% if m.photo %}{% set p = photo(m.photo) %}<img src="{{ root }}{{ p.src }}" srcset="{{ p.srcset }}" sizes="(min-width: 900px) 22vw, 45vw" width="{{ p.width }}" height="{{ p.height }}" alt="{{ m.name }}" loading="lazy" decoding="async">{% endif %}
+      {% if m.photo %}{% set p = photo(m.photo) %}<img src="{{ root }}{{ p.src }}" srcset="{{ p.srcset | replace('img/', root ~ 'img/') }}" sizes="(min-width: 900px) 22vw, 45vw" width="{{ p.width }}" height="{{ p.height }}" alt="{{ m.name }}" loading="lazy" decoding="async">{% else %}<div style="aspect-ratio:4/5;background:var(--line);margin-bottom:12px" aria-hidden="true"></div>{% endif %}
       <p class="person__name">{{ m.name }}</p>
       <p class="person__role">{{ m.role }}</p>
     </li>

@@ -5,17 +5,23 @@
   "intro": "Your gift pays for meals, school fees, uniforms and beds in our three centres in Ndola, and for the staff who go out on the streets by day and at night.",
   "online": {
     "heading": "Give online",
-    "text": "You can give online on Dai cistai, the fundraising site of the Pope John XXIII Community, where our page is written in Italian.",
+    "text": "You can give online on Dai cistai, the fundraising site of the Pope John XXIII Community, where our page is in English.",
     "button": "Give on Dai cistai"
   },
   "bank": {
     "heading": "Bank transfer",
     "text": "You can also give by bank transfer to our account in Zambia. Please write \"Cicetekelo Youth Project\" as the payment reference, so that the gift reaches the project.",
-    "account_name": "",
-    "bank_name": "",
-    "account_number": "",
-    "branch": "",
-    "swift": "",
+    "account_name": "Cicetekelo Youth Project",
+    "account_number": "025 1706212",
+    "bank_name": "Absa Bank Zambia PLC",
+    "branch": "Ndola Business Centre",
+    "swift": "BARCZMLX",
+    "sort_code": "020125",
+    "currency": "Zambian kwacha (ZMW)",
+    "currency_note": "The account is in Zambian kwacha. A gift in another currency is converted into kwacha, and the banks may charge a fee. For a transfer in US dollars, give your bank the correspondent bank below.",
+    "usd_heading": "Transfers in US dollars",
+    "correspondent_bank": "JP Morgan, New York",
+    "correspondent_swift": "CHASUS33",
     "missing": "We are adding the account details to this page. Until then, write to us and we will send them to you."
   },
   "volunteer": {

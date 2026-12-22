@@ -26,7 +26,17 @@
       <dt>Account number</dt><dd>{{ b.account_number }}</dd>
       {% if b.branch %}<dt>Branch</dt><dd>{{ b.branch }}</dd>{% endif %}
       {% if b.swift %}<dt>SWIFT</dt><dd>{{ b.swift }}</dd>{% endif %}
+      {% if b.sort_code %}<dt>Sort code</dt><dd>{{ b.sort_code }}</dd>{% endif %}
+      {% if b.currency %}<dt>Currency</dt><dd>{{ b.currency }}</dd>{% endif %}
     </dl>
+    {% if b.currency_note %}<p style="margin-top:16px">{{ b.currency_note }}</p>{% endif %}
+    {% if b.correspondent_bank %}
+    <h3 style="margin:28px 0 12px">{{ b.usd_heading }}</h3>
+    <dl class="bank">
+      <dt>Correspondent bank</dt><dd>{{ b.correspondent_bank }}</dd>
+      {% if b.correspondent_swift %}<dt>SWIFT</dt><dd>{{ b.correspondent_swift }}</dd>{% endif %}
+    </dl>
+    {% endif %}
     {% else %}
     <p>{{ b.missing }}</p>
     {% if site.email %}<a class="btn btn--outline" href="mailto:{{ site.email }}">Write to {{ site.email }}</a>
