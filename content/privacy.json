@@ -1,0 +1,41 @@
+{
+  "title": "Privacy - Cicetekelo Youth Project",
+  "description": "What cicetekelo.org records when you visit, and how to change your choice about Google cookies.",
+  "heading": "Privacy",
+  "intro": "This site counts how many people who come from our Google ads go on to give or write to us. It does this only if you accept.",
+  "sections": [
+    {
+      "heading": "If you accept",
+      "paragraphs": [
+        "The site loads a Google Ads tag, which places cookies on your device for up to 90 days. When you arrive from one of our ads and press the button to give on Dai cistai or the link to write to us, Google records the click and links it to the ad. We see totals for each ad and do not see your name.",
+        "Google receives your IP address and details about your browser and the page you are on. We have turned off the use of this data to show you personalised ads."
+      ]
+    },
+    {
+      "heading": "If you refuse",
+      "paragraphs": [
+        "The Google tag does not load, and the site works in the same way. Your browser keeps only the answer you gave, so that we do not ask again on every page."
+      ]
+    },
+    {
+      "heading": "Other sites",
+      "paragraphs": [
+        "This site is hosted on GitHub Pages, and GitHub records the IP addresses of visitors for security. Gifts made on Dai cistai are handled by the Pope John XXIII Community under its own privacy policy. If you write to us, we use your address to answer you."
+      ]
+    },
+    {
+      "heading": "Your choice and your questions",
+      "paragraphs": [
+        "You can change your answer at any time with the button below. For questions about your data, or to ask us to delete an email you sent, write to Cicetekelo Youth Project Limited at the address at the bottom of this page."
+      ]
+    }
+  ],
+  "button": "Change my choice",
+  "banner": {
+    "text": "May Google cookies count whether visitors from our ads go on to give or write to us?",
+    "link": "Privacy",
+    "accept": "Accept",
+    "refuse": "Refuse"
+  },
+  "footer_link": "Privacy"
+}

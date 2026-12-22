@@ -251,3 +251,12 @@ a.donor__mark:hover{border-color:var(--red)}
 .split__contacts a{color:inherit}
 .stories__contact{margin-top:28px;font-size:15px;color:rgba(255,255,255,.85)}
 .stories__contact a{color:#fff;font-weight:600}
+
+/* Question about Google cookies, at the bottom of the screen */
+button.btn--outline{background:#fff}
+.consent{position:fixed;left:0;right:0;bottom:0;z-index:6;background:#fff;border-top:3px solid var(--red);box-shadow:0 -4px 20px rgba(31,26,27,.14)}
+.consent[hidden]{display:none}
+.consent__inner{max-width:var(--wrap);margin:auto;padding:16px var(--gutter);display:flex;flex-wrap:wrap;align-items:center;gap:12px 28px}
+.consent p{flex:1 1 22em;font-size:16px;line-height:1.5}
+.consent__buttons{display:flex;gap:12px}
+@media (max-width:599px){.consent__buttons{width:100%}.consent__buttons .btn{flex:1}}

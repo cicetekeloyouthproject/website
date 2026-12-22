@@ -18,7 +18,8 @@
 <link rel="preload" href="{{ root }}assets/fonts/open-sans-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{{ root }}assets/site.css?v={{ asset_v }}">
 <script src="{{ root }}assets/site.js?v={{ asset_v }}" defer></script>
-  <script type="application/ld+json">{{ {
+{% if ads.google_ads_id %}<script src="{{ root }}assets/consent.js?v={{ asset_v }}" defer></script>
+{% endif %}  <script type="application/ld+json">{{ {
     "@context": "https://schema.org",
     "@type": "NGO",
     "name": site.site_name,
@@ -77,10 +78,24 @@
       <li><a href="{{ root }}about/index.html">About us</a></li>
       <li><a href="{{ root }}transparency/index.html">Transparency</a></li>
       <li><a href="{{ root }}donate/index.html">Donate</a></li>
+      {% if ads.google_ads_id %}<li><a href="{{ root }}privacy/index.html">{{ privacy.footer_link }}</a></li>{% endif %}
       <li><a href="{{ site.facebook }}">Facebook</a></li>
       <li><a href="{{ site.instagram }}">Instagram</a></li>
     </ul>
   </div>
 </footer>
+{% if ads.google_ads_id %}
+<section class="consent" id="consent" aria-label="Google cookies" hidden
+  data-ads-id="{{ ads.google_ads_id }}" data-label-donate="{{ ads.label_donate }}" data-label-email="{{ ads.label_email }}"
+  data-donate-url="{{ site.donate_url }}" data-email="{{ site.email }}">
+  <div class="consent__inner">
+    <p>{{ privacy.banner.text }} <a href="{{ root }}privacy/index.html">{{ privacy.banner.link }}</a></p>
+    <div class="consent__buttons">
+      <button class="btn btn--outline" type="button" data-consent="no">{{ privacy.banner.refuse }}</button>
+      <button class="btn btn--outline" type="button" data-consent="yes">{{ privacy.banner.accept }}</button>
+    </div>
+  </div>
+</section>
+{% endif %}
 </body>
 </html>
