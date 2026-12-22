@@ -156,6 +156,12 @@ collections:
               - {name: account_number, label: "Numero di conto", widget: string, required: false, hint: "I dati del conto appaiono sul sito solo quando questo campo è pieno."}
               - {name: branch, label: "Filiale", widget: string, required: false}
               - {name: swift, label: "Codice SWIFT", widget: string, required: false}
+              - {name: sort_code, label: "Sort code", widget: string, required: false}
+              - {name: currency, label: "Valuta del conto", widget: string, required: false}
+              - {name: currency_note, label: "Testo sotto i dati del conto (valuta)", widget: text, required: false}
+              - {name: usd_heading, label: "Titolo della parte in dollari", widget: string, required: false}
+              - {name: correspondent_bank, label: "Banca corrispondente per i dollari", widget: string, required: false}
+              - {name: correspondent_swift, label: "SWIFT della banca corrispondente", widget: string, required: false}
               - {name: missing, label: "Testo mostrato finché il numero di conto è vuoto", widget: text}
           - label: "Volontariato"
             name: volunteer
