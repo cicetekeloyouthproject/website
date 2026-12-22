@@ -33,7 +33,7 @@
   ],
   "button": "Change my answer",
   "banner": {
-    "text": "We would like to count how many people who find us through Google ads then give or write to us. If you accept, Google places cookies on your device.",
+    "text": "If you accept, Google will use cookies to count how many people come from our ads and then give or write to us.",
     "link": "Read more",
     "accept": "Accept",
     "refuse": "No, thank you"
