@@ -11,11 +11,17 @@
   "bank": {
     "heading": "Bank transfer",
     "text": "You can also give by bank transfer to our account in Zambia. Please write \"Cicetekelo Youth Project\" as the payment reference, so that the gift reaches the project.",
-    "account_name": "",
-    "bank_name": "",
-    "account_number": "",
-    "branch": "",
-    "swift": "",
+    "account_name": "Cicetekelo Youth Project",
+    "account_number": "025 1706212",
+    "bank_name": "Absa Bank Zambia PLC",
+    "branch": "Ndola Business Centre",
+    "swift": "BARCZMLX",
+    "sort_code": "020125",
+    "currency": "Zambian kwacha (ZMW)",
+    "currency_note": "The account is in Zambian kwacha. A gift in another currency is converted into kwacha, and the banks may charge a fee. For a transfer in US dollars, give your bank the correspondent bank below.",
+    "usd_heading": "Transfers in US dollars",
+    "correspondent_bank": "JP Morgan, New York",
+    "correspondent_swift": "CHASUS33",
     "missing": "We are adding the account details to this page. Until then, write to us and we will send them to you."
   },
   "volunteer": {
