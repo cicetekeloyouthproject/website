@@ -47,7 +47,40 @@
   "team": {
     "heading": "Our team",
     "intro": "Zambian social workers, teachers, educators, coaches and cooks work in the centres every day, together with Italian volunteers of the White Helmets civil service.",
-    "people": []
+    "people": [
+      {
+        "name": "Sam Banda",
+        "role": "Human Resources Officer"
+      },
+      {
+        "name": "Christopher Mulenga",
+        "role": "Project Administrator"
+      },
+      {
+        "name": "Chiwele Mutambu",
+        "role": "Accountant"
+      },
+      {
+        "name": "Daniel Zyambo",
+        "role": "Agriculture Manager"
+      },
+      {
+        "name": "Elena Belluzzi",
+        "role": "Gigibontà Manager"
+      },
+      {
+        "name": "Clement Mwamba",
+        "role": "Head of Education"
+      },
+      {
+        "name": "Vadya Phiri",
+        "role": "Co-head of Education"
+      },
+      {
+        "name": "Davies Mulenga",
+        "role": "VET Training Coordinator"
+      }
+    ]
   },
   "donors": {
     "heading": "Our donors",
