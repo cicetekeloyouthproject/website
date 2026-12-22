@@ -1,41 +1,42 @@
 {
   "title": "Privacy - Cicetekelo Youth Project",
-  "description": "What cicetekelo.org records when you visit, and how to change your choice about Google cookies.",
+  "description": "What cicetekelo.org and Google record when you visit, and how to change your answer about cookies.",
   "heading": "Privacy",
-  "intro": "This site counts how many people who come from our Google ads go on to give or write to us. It does this only if you accept.",
+  "intro": "When people reach this site from one of our Google ads, we would like to know how many of them then give or write to us, and we ask for your permission before counting.",
   "sections": [
     {
-      "heading": "If you accept",
+      "heading": "When you accept",
       "paragraphs": [
-        "The site loads a Google Ads tag, which places cookies on your device for up to 90 days. When you arrive from one of our ads and press the button to give on Dai cistai or the link to write to us, Google records the click and links it to the ad. We see totals for each ad and do not see your name.",
-        "Google receives your IP address and details about your browser and the page you are on. We have turned off the use of this data to show you personalised ads."
+        "Google places cookies on your device, which last up to 90 days. If you came from one of our ads and then open our page on Dai cistai or write to our email address, Google adds your click to the count for that ad, and we see the total without your name.",
+        "Google also receives your IP address, the type of browser you use and the address of the page you are reading. We have asked Google not to use this information to show you personalised ads."
       ]
     },
     {
-      "heading": "If you refuse",
+      "heading": "When you say no",
       "paragraphs": [
-        "The Google tag does not load, and the site works in the same way. Your browser keeps only the answer you gave, so that we do not ask again on every page."
+        "Google places no cookies, and you can read the whole site as before. Your browser remembers your answer, so that we do not ask you again on the next page."
       ]
     },
     {
-      "heading": "Other sites",
+      "heading": "Donations, emails and hosting",
       "paragraphs": [
-        "This site is hosted on GitHub Pages, and GitHub records the IP addresses of visitors for security. Gifts made on Dai cistai are handled by the Pope John XXIII Community under its own privacy policy. If you write to us, we use your address to answer you."
+        "If you give on Dai cistai, the Pope John XXIII Community receives your details and its own privacy policy applies. If you write to us, we use your email address to answer you.",
+        "GitHub, the company that hosts this site, records the IP addresses of visitors for security reasons."
       ]
     },
     {
-      "heading": "Your choice and your questions",
+      "heading": "How to change your answer",
       "paragraphs": [
-        "You can change your answer at any time with the button below. For questions about your data, or to ask us to delete an email you sent, write to Cicetekelo Youth Project Limited at the address at the bottom of this page."
+        "Press the button below to see the question again and answer it differently. If you have a question about your data, or would like us to delete an email you sent, write to info@cicetekelo.org."
       ]
     }
   ],
-  "button": "Change my choice",
+  "button": "Change my answer",
   "banner": {
-    "text": "May Google cookies count whether visitors from our ads go on to give or write to us?",
-    "link": "Privacy",
+    "text": "We would like to count how many people who find us through Google ads then give or write to us. If you accept, Google places cookies on your device.",
+    "link": "Read more",
     "accept": "Accept",
-    "refuse": "Refuse"
+    "refuse": "No, thank you"
   },
   "footer_link": "Privacy"
 }
