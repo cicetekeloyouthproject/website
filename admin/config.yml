@@ -18,6 +18,10 @@ logo:
 
 media_folder: media
 public_folder: /media
+# Only the site's own photos: no stock photos, no AI images.
+media_libraries:
+  stock_assets: false
+  image_creation: false
 
 collections:
   - name: pages
