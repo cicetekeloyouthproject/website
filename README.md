@@ -17,8 +17,12 @@ python build.py
 python -m http.server -d _site 8000
 ```
 
-Open http://localhost:8000. To try the editor without logging in, run `npx decap-server` in this folder,
-set `local_backend: true` in `admin/config.yml` (do not commit it), and open http://localhost:8000/admin/.
+Open http://localhost:8000.
+
+The editor at /admin/ is Sveltia CMS 5.17.1, kept in admin/sveltia (no CDN). In sveltia-cms.js the locale
+URL was changed to /admin/sveltia/locales, where it.json and en-US.json are. To update the editor, copy the
+new dist files from the @sveltia/cms package and change that URL again. People sign in with a fine-grained
+GitHub token limited to this repository (Contents: read and write).
 
 ## Publishing
 
