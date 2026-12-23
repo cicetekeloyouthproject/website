@@ -78,6 +78,31 @@ collections:
                   - {name: text, label: "Una frase sul centro", widget: text}
                   - {name: photo, label: "Foto", widget: image}
                   - {name: photo_alt, label: "Cosa mostra la foto", widget: string}
+          - label: "Skills Training Centre (corsi)"
+            name: skills
+            widget: object
+            fields:
+              - {name: heading, label: "Titolo", widget: string}
+              - {name: text, label: "Testo", widget: text}
+              - {name: photo, label: "Foto", widget: image}
+              - {name: photo_alt, label: "Cosa mostra la foto", widget: string}
+          - label: "Canteen"
+            name: canteens
+            widget: object
+            fields:
+              - {name: heading, label: "Titolo", widget: string}
+              - {name: text, label: "Testo", widget: text, hint: "Il numero dei pasti viene dai conteggi di CYP EAT. Quando cambia, cambialo anche nella pagina Transparency."}
+              - label: "Foto"
+                name: photos
+                widget: list
+                min: 2
+                max: 2
+                allow_add: false
+                allow_remove: false
+                hint: "Due foto. La prima è larga, la seconda quadrata."
+                fields:
+                  - {name: photo, label: "Foto", widget: image}
+                  - {name: alt, label: "Cosa mostra la foto", widget: string}
           - label: "Imprese sociali"
             name: enterprises
             widget: object

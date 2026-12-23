@@ -42,7 +42,7 @@
       {
         "title": "Secondary school or a trade",
         "place": "Minsundu Youth Centre",
-        "text": "Young people over 16, from our own centres or sent by other organisations, live at the Minsundu Youth Centre or come in by day. They go on to secondary school up to grade 12, or follow a two-year course in agriculture, mechanics or carpentry at our Skills Training Centre, registered with TEVETA, with a placement in local companies in the second year.",
+        "text": "Young people over 16, from our own centres or sent by other organisations, live at the Minsundu Youth Centre or come in by day. They go on to secondary school up to grade 12, or learn a trade at our Skills Training Centre.",
         "photo": "/media/step-5-mechanics.jpg",
         "photo_alt": "Students in blue overalls work on an engine at the Minsundu Skills Training Centre"
       },
@@ -81,9 +81,29 @@
       }
     ]
   },
+  "skills": {
+    "heading": "Mechanics, carpentry and agriculture at Minsundu",
+    "text": "In the mechanics workshop, students learn to repair cars and engines. The course is part of the two-year programme of our Skills Training Centre, which also teaches carpentry and agriculture. The centre is registered with TEVETA, the Zambian authority for technical and vocational training, and in the second year the students do a placement in local companies.",
+    "photo": "/media/skills-mechanics-wheel.jpg",
+    "photo_alt": "A mechanics student sits on a tyre and works on the front wheel of a car in the Minsundu workshop"
+  },
+  "canteens": {
+    "heading": "About 350 meals a day from our kitchens",
+    "text": "In the morning, the cooks at Minsundu prepare lunch, which is nshima with a vegetable and eggs, beans, fish, chicken or pork. The number counts lunch and dinner on school days in November and December 2026, in the kitchens at Luigi, Minsundu and Nkwazi. The kitchens also serve breakfast.",
+    "photos": [
+      {
+        "photo": "/media/canteen-grill.jpg",
+        "alt": "Two cooks grill chicken for lunch outside the Minsundu kitchen"
+      },
+      {
+        "photo": "/media/canteen-vegetables.jpg",
+        "alt": "A cook washes and peels vegetables for lunch at the Minsundu kitchen"
+      }
+    ]
+  },
   "enterprises": {
     "heading": "Gigibontà and the Cicetekelo Social Farm",
-    "text": "The Pope John XXIII Community opened Gigibontà in Ndola in 2011, as part of the Cicetekelo Youth Project. Gigibontà makes gelato with fresh local fruit, coffee and pastries, and sells them at Kansenshi Mall and Jacaranda Mall in Ndola and at Mukuba Mall in Kitwe. The Cicetekelo Social Farm raises goats and other livestock, produces milk and meat, and grows maize and vegetables. Most of its food goes to our kitchens, which feed more than 500 people a day, and the farm sells the rest. In 2026, a container brought the farm a tractor and a seeder, paid for by the Gruppo Famiglie di Bentivoglio and Noi con l'Africa APS.",
+    "text": "The Pope John XXIII Community opened Gigibontà in Ndola in 2011, as part of the Cicetekelo Youth Project. Gigibontà makes gelato with fresh local fruit, coffee and pastries, and sells them at Kansenshi Mall and Jacaranda Mall in Ndola and at Mukuba Mall in Kitwe. The Cicetekelo Social Farm raises goats and other livestock, produces milk and meat, and grows maize and vegetables. Most of its food goes to our kitchens, and the farm sells the rest. In 2026, a container brought the farm a tractor and a seeder, paid for by the Gruppo Famiglie di Bentivoglio and Noi con l'Africa APS.",
     "photo": "/media/farm-goats.jpg",
     "photo_alt": "A herder walking behind a flock of goats at the Cicetekelo Social Farm",
     "link": "https://www.instagram.com/gigibonta_zambia/",

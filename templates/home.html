@@ -53,6 +53,31 @@
   </div>
 </section>
 
+{% if page.skills %}
+<section class="split" id="skills" aria-labelledby="skills-h">
+  {{ img(page.skills.photo, page.skills.photo_alt, "(min-width: 900px) 50vw, 100vw", "split__photo") }}
+  <div class="split__body">
+    <h2 id="skills-h">{{ page.skills.heading }}</h2>
+    <p>{{ page.skills.text }}</p>
+  </div>
+</section>
+{% endif %}
+
+{% if page.canteens %}
+<section class="canteens" id="canteens" aria-labelledby="canteens-h">
+  <div class="wrap">
+    <div class="canteens__head">
+      <h2 id="canteens-h">{{ page.canteens.heading }}</h2>
+      <p>{{ page.canteens.text }}</p>
+    </div>
+    <div class="canteens__photos">
+      {{ img(page.canteens.photos[0].photo, page.canteens.photos[0].alt, "(min-width: 700px) 58vw, 100vw") }}
+      {{ img(page.canteens.photos[1].photo, page.canteens.photos[1].alt, "(min-width: 700px) 39vw, 100vw") }}
+    </div>
+  </div>
+</section>
+{% endif %}
+
 <section class="split" id="enterprises" aria-labelledby="ent-h">
   {{ img(page.enterprises.photo, page.enterprises.photo_alt, "(min-width: 900px) 50vw, 100vw", "split__photo") }}
   <div class="split__body">
