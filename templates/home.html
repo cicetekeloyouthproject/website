@@ -114,8 +114,9 @@
       <a href="{{ site.instagram }}">More on Instagram</a>
     </div>
     <ul class="latest__grid">
-      {% for p in page.latest.photos %}
-      <li>{{ img(p.photo, p.alt, "(min-width: 900px) 16vw, 45vw", "latest__photo") }}</li>
+      {% set ig = (page.latest.instagram or []) | selectattr("publish") | selectattr("photo") | list %}
+      {% for p in (ig + page.latest.photos)[:6] %}
+      <li>{% if p.link %}<a href="{{ p.link }}" rel="noopener">{% endif %}{{ img(p.photo, p.alt or "Photo from the Cicetekelo Instagram page", "(min-width: 900px) 16vw, 45vw", "latest__photo") }}{% if p.link %}</a>{% endif %}</li>
       {% endfor %}
     </ul>
   </div>
