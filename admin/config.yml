@@ -122,11 +122,27 @@ collections:
             widget: object
             fields:
               - {name: heading, label: "Titolo", widget: string}
+              - label: "Post di Instagram"
+                name: instagram
+                widget: list
+                required: false
+                allow_add: false
+                allow_remove: false
+                allow_reorder: false
+                summary: "{{fields.date}} {{fields.alt}}"
+                hint: "Il sito aggiunge qui da solo i post nuovi di Instagram. Tocca il link per aprire il post. Se il post è del Cicetekelo Youth Project, spunta Mettere sul sito e scrivi cosa mostra la foto, senza nomi di bambini. Dopo il salvataggio la foto compare per prima in questa riga entro pochi minuti. Le bozze non spuntate spariscono dopo 60 giorni."
+                fields:
+                  - {name: id, widget: hidden}
+                  - {name: date, label: "Data del post", widget: string, readonly: true}
+                  - {name: link, label: "Link al post (tocca per aprirlo)", widget: string, readonly: true}
+                  - {name: publish, label: "Mettere sul sito", widget: boolean, default: false}
+                  - {name: alt, label: "Cosa mostra la foto (in inglese, senza nomi di bambini)", widget: string, required: false}
+                  - {name: photo, widget: hidden}
               - label: "Foto"
                 name: photos
                 widget: list
                 summary: "{{fields.alt}}"
-                hint: "Sei foto riempiono la riga sul computer."
+                hint: "Sei foto riempiono la riga sul computer. I post di Instagram messi sul sito prendono il posto delle ultime foto di questa lista."
                 fields:
                   - {name: photo, label: "Foto", widget: image}
                   - {name: alt, label: "Cosa mostra la foto", widget: string}

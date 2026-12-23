@@ -10,5 +10,14 @@
 </head>
 <body>
 <script src="/admin/sveltia/sveltia-cms.js"></script>
+<script>
+// Home > Post di Instagram: the link field is read only, so a tap on it opens the post.
+document.addEventListener("click", function (e) {
+  var f = e.target;
+  if (f.tagName === "INPUT" && f.readOnly && f.value.indexOf("https://www.instagram.com/") === 0) {
+    window.open(f.value, "_blank", "noopener");
+  }
+});
+</script>
 </body>
 </html>
