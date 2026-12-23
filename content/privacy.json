@@ -1,0 +1,42 @@
+{
+  "title": "Privacy - Cicetekelo Youth Project",
+  "description": "What cicetekelo.org and Google record when you visit, and how to change your answer about cookies.",
+  "heading": "Privacy",
+  "intro": "When people reach this site from one of our Google ads, we would like to know how many of them then give or write to us, and we ask for your permission before counting.",
+  "sections": [
+    {
+      "heading": "When you accept",
+      "paragraphs": [
+        "Google places cookies on your device, which last up to 90 days. If you came from one of our ads and then open our page on Dai cistai or write to our email address, Google adds your click to the count for that ad, and we see the total without your name.",
+        "Google also receives your IP address, the type of browser you use and the address of the page you are reading. We have asked Google not to use this information to show you personalised ads."
+      ]
+    },
+    {
+      "heading": "When you say no",
+      "paragraphs": [
+        "Google places no cookies, and you can read the whole site as before. Your browser remembers your answer, so that we do not ask you again on the next page."
+      ]
+    },
+    {
+      "heading": "Donations, emails and hosting",
+      "paragraphs": [
+        "If you give on Dai cistai, the Pope John XXIII Community receives your details and its own privacy policy applies. If you write to us, we use your email address to answer you.",
+        "GitHub, the company that hosts this site, records the IP addresses of visitors for security reasons."
+      ]
+    },
+    {
+      "heading": "How to change your answer",
+      "paragraphs": [
+        "Press the button below to see the question again and answer it differently. If you have a question about your data, or would like us to delete an email you sent, write to info@cicetekelo.org."
+      ]
+    }
+  ],
+  "button": "Change my answer",
+  "banner": {
+    "text": "If you accept, Google will use cookies to count how many people come from our ads and then give or write to us.",
+    "link": "Read more",
+    "accept": "Accept",
+    "refuse": "No, thank you"
+  },
+  "footer_link": "Privacy"
+}

@@ -33,3 +33,7 @@ Photos are resized by `build.py` (640, 1080 and 1600 px), so upload them at full
 
 Colours and type follow the CYP design system (red palette, Ubuntu and Open Sans).
 The home page tells the path of a child in five steps; the red line beside the steps fills as the reader scrolls.
+
+## Counting clicks from Google Ads
+
+`content/ads.json` holds the Google Ads ID (`AW-...`) and the two conversion labels: the button to give on Dai cistai and the link to info@cicetekelo.org. While the ID is empty, the site has no cookie question, no Google code and no Privacy page. With the ID, `assets/consent.js` asks the visitor and loads Google only after "Accept". Texts are in `content/privacy.json`.

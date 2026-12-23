@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block main %}
+<section class="page-head">
+  <div class="wrap">
+    <h1>{{ page.heading }}</h1>
+    <p class="lead">{{ page.intro }}</p>
+  </div>
+</section>
+<div class="chitenge" aria-hidden="true"></div>
+
+<div class="wrap prose-cols">
+  {% for s in page.sections %}
+  <section>
+    <h2>{{ s.heading }}</h2>
+    {% for p in s.paragraphs %}<p>{{ p }}</p>{% endfor %}
+    {% if loop.last %}<div class="actions"><button class="btn btn--outline" type="button" data-consent-open>{{ page.button }}</button></div>{% endif %}
+  </section>
+  {% endfor %}
+</div>
+{% endblock %}

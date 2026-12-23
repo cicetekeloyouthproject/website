@@ -99,18 +99,25 @@ def main():
 
     env = Environment(loader=FileSystemLoader(ROOT / "templates"), autoescape=select_autoescape())
     env.globals["photo"] = photo
-    # Changes when site.css or site.js change, so browsers fetch the new files instead of an old cached copy.
+    # Changes when the styles or scripts change, so browsers fetch the new files instead of an old cached copy.
     digest = hashlib.sha1()
-    for f in ("site.css", "site.js"):
+    for f in ("site.css", "site.js", "consent.js"):
         digest.update((ROOT / "assets" / f).read_bytes())
     env.globals["asset_v"] = digest.hexdigest()[:10]
     settings = load("settings.json")
+    # Google Ads click counting. While google_ads_id is empty, the site has no cookie question and no privacy page.
+    ads = load("ads.json")
+    if ads["google_ads_id"] and not (ads["label_donate"] and ads["label_email"]):
+        raise SystemExit("content/ads.json has the Google Ads ID but a label is missing.")
+    env.globals["ads"] = ads
+    env.globals["privacy"] = load("privacy.json")
+    pages = PAGES + ([("privacy.json", "privacy.html", "privacy/index.html")] if ads["google_ads_id"] else [])
     press = load("press.json")
     press["items"] = sorted(press["items"], key=lambda i: i["date"], reverse=True)
     env.globals["press"] = press
     env.filters["link_label"] = link_label
     env.filters["long_date"] = long_date
-    for content_file, template, out_file in PAGES:
+    for content_file, template, out_file in pages:
         page = load(content_file)
         root = "../" * out_file.count("/")
         html = env.get_template(template).render(site=settings, page=page, root=root, path="/" + out_file.replace("index.html", ""))
