@@ -11,7 +11,7 @@
     <h1>{{ page.hero.heading }}</h1>
     <p class="hero__text">{{ page.hero.text }}</p>
     <div class="actions">
-      <a class="btn btn--light" href="{{ root }}donate/index.html">Donate</a>
+      <a class="btn btn--light" href="{{ root }}donate/">Donate</a>
       <a class="btn btn--ghost" href="#path">Follow the path</a>
     </div>
   </div>
@@ -52,6 +52,31 @@
     </ul>
   </div>
 </section>
+
+{% if page.skills %}
+<section class="split" id="skills" aria-labelledby="skills-h">
+  {{ img(page.skills.photo, page.skills.photo_alt, "(min-width: 900px) 50vw, 100vw", "split__photo") }}
+  <div class="split__body">
+    <h2 id="skills-h">{{ page.skills.heading }}</h2>
+    <p>{{ page.skills.text }}</p>
+  </div>
+</section>
+{% endif %}
+
+{% if page.canteens %}
+<section class="canteens" id="canteens" aria-labelledby="canteens-h">
+  <div class="wrap">
+    <div class="canteens__head">
+      <h2 id="canteens-h">{{ page.canteens.heading }}</h2>
+      <p>{{ page.canteens.text }}</p>
+    </div>
+    <div class="canteens__photos">
+      {{ img(page.canteens.photos[0].photo, page.canteens.photos[0].alt, "(min-width: 700px) 58vw, 100vw") }}
+      {{ img(page.canteens.photos[1].photo, page.canteens.photos[1].alt, "(min-width: 700px) 39vw, 100vw") }}
+    </div>
+  </div>
+</section>
+{% endif %}
 
 <section class="split" id="enterprises" aria-labelledby="ent-h">
   {{ img(page.enterprises.photo, page.enterprises.photo_alt, "(min-width: 900px) 50vw, 100vw", "split__photo") }}
@@ -114,8 +139,9 @@
       <a href="{{ site.instagram }}">More on Instagram</a>
     </div>
     <ul class="latest__grid">
-      {% for p in page.latest.photos %}
-      <li>{{ img(p.photo, p.alt, "(min-width: 900px) 16vw, 45vw", "latest__photo") }}</li>
+      {% set ig = (page.latest.instagram or []) | selectattr("publish") | selectattr("photo") | list %}
+      {% for p in (ig + page.latest.photos)[:6] %}
+      <li>{% if p.link %}<a href="{{ p.link }}" rel="noopener">{% endif %}{{ img(p.photo, p.alt or "Photo from the Cicetekelo Instagram page", "(min-width: 900px) 16vw, 45vw", "latest__photo") }}{% if p.link %}</a>{% endif %}</li>
       {% endfor %}
     </ul>
   </div>
@@ -126,7 +152,7 @@
     <h2 id="give-h">Gifts pay for meals, school fees and beds for children in Ndola.</h2>
     <div class="actions">
       <a class="btn btn--light" href="{{ site.donate_url }}">Give on Dai cistai</a>
-      <a class="btn btn--ghost" href="{{ root }}donate/index.html#bank">Bank transfer</a>
+      <a class="btn btn--ghost" href="{{ root }}donate/#bank">Bank transfer</a>
     </div>
   </div>
 </section>

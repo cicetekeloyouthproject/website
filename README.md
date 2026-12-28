@@ -4,7 +4,7 @@ Website of the Cicetekelo Youth Project, Ndola, Zambia.
 
 ## Who changes what
 
-- **Texts and photos**: in the editor at https://cicetekelo.org/admin (Decap CMS). It saves to `content/*.json` and `media/`.
+- **Texts and photos**: in the editor at https://cicetekelo.org/admin (Sveltia CMS). It saves to `content/*.json` and `media/`.
 - **Layout and code**: `templates/` (Jinja2 HTML), `assets/site.css`, `assets/site.js`, `build.py`.
 
 One owner per file: do not edit `content/` by hand while someone works in the editor.
@@ -17,13 +17,28 @@ python build.py
 python -m http.server -d _site 8000
 ```
 
-Open http://localhost:8000. To try the editor without logging in, run `npx decap-server` in this folder,
-set `local_backend: true` in `admin/config.yml` (do not commit it), and open http://localhost:8000/admin/.
+Open http://localhost:8000.
+
+The editor at /admin/ is Sveltia CMS 5.17.1, kept in admin/sveltia (no CDN). In sveltia-cms.js the locale
+URL was changed to /admin/sveltia/locales, where it.json and en-US.json are. To update the editor, copy the
+new dist files from the @sveltia/cms package and change that URL again. People sign in with a fine-grained
+GitHub token limited to this repository (Contents: read and write).
 
 ## Publishing
 
 Every push to `main` runs `.github/workflows/deploy.yml`: it builds `_site/` and publishes it on GitHub Pages.
 Photos are resized by `build.py` (640, 1080 and 1600 px), so upload them at full size.
+
+## Instagram drafts
+
+`scripts/fetch_instagram.py` runs at every build and each morning. It adds the new posts of the Cicetekelo Instagram
+account to the editor (Home > Foto di quest'anno > Post di Instagram) with their date and link. The photo is downloaded
+only after someone ticks "Mettere sul sito". Drafts not ticked are removed after 60 days.
+
+- Secret `IG_TOKEN`: the Instagram key, from the Meta app (Instagram > API setup with Instagram login). It lasts 60 days
+  and the morning run renews it. If the drafts stop, generate a new key and replace the secret.
+- Secret `GH_SECRETS_TOKEN` (optional): a GitHub key for this repository with "Secrets: read and write". The script uses
+  it to save the renewed key when Instagram returns a different one.
 
 ## Design
 

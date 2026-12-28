@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ page.title }}</title>
 <meta name="description" content="{{ page.description }}">
+<link rel="canonical" href="https://cicetekelo.org{{ path }}">
 <meta property="og:title" content="{{ page.title }}">
 <meta property="og:description" content="{{ page.description }}">
 {% block og_image %}{% endblock %}
@@ -40,17 +41,17 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
   <div class="top__inner">
-    <a class="brand" href="{{ root }}index.html">
+    <a class="brand" href="{{ root or "./" }}">
       <img src="{{ root }}assets/seal-red.svg" alt="" width="48" height="48">
       <span>{{ site.site_name }}</span>
     </a>
     <nav class="nav" id="nav" aria-label="Main">
-      <a href="{{ root }}index.html#path">The path</a>
-      <a href="{{ root }}index.html#centres">Centres</a>
-      <a href="{{ root }}about/index.html"{% if path == "/about/" %} aria-current="page"{% endif %}>About us</a>
-      <a href="{{ root }}transparency/index.html"{% if path == "/transparency/" %} aria-current="page"{% endif %}>Transparency</a>
+      <a href="{{ root or "./" }}#path">The path</a>
+      <a href="{{ root or "./" }}#centres">Centres</a>
+      <a href="{{ root }}about/"{% if path == "/about/" %} aria-current="page"{% endif %}>About us</a>
+      <a href="{{ root }}transparency/"{% if path == "/transparency/" %} aria-current="page"{% endif %}>Transparency</a>
     </nav>
-    <a class="btn btn--red top__donate" href="{{ root }}donate/index.html"{% if path == "/donate/" %} aria-current="page"{% endif %}>Donate</a>
+    <a class="btn btn--red top__donate" href="{{ root }}donate/"{% if path == "/donate/" %} aria-current="page"{% endif %}>Donate</a>
     <button class="menu" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu">
       <svg aria-hidden="true" width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M3 6h16M3 11h16M3 16h16"/></svg>
     </button>
@@ -75,10 +76,10 @@
       </div>
     </div>
     <ul class="foot__links">
-      <li><a href="{{ root }}about/index.html">About us</a></li>
-      <li><a href="{{ root }}transparency/index.html">Transparency</a></li>
-      <li><a href="{{ root }}donate/index.html">Donate</a></li>
-      {% if ads.google_ads_id %}<li><a href="{{ root }}privacy/index.html">{{ privacy.footer_link }}</a></li>{% endif %}
+      <li><a href="{{ root }}about/">About us</a></li>
+      <li><a href="{{ root }}transparency/">Transparency</a></li>
+      <li><a href="{{ root }}donate/">Donate</a></li>
+      {% if ads.google_ads_id %}<li><a href="{{ root }}privacy/">{{ privacy.footer_link }}</a></li>{% endif %}
       <li><a href="{{ site.facebook }}">Facebook</a></li>
       <li><a href="{{ site.instagram }}">Instagram</a></li>
     </ul>
@@ -89,7 +90,7 @@
   data-ads-id="{{ ads.google_ads_id }}" data-label-donate="{{ ads.label_donate }}" data-label-email="{{ ads.label_email }}"
   data-donate-url="{{ site.donate_url }}" data-email="{{ site.email }}">
   <div class="consent__inner">
-    <p>{{ privacy.banner.text }} <a href="{{ root }}privacy/index.html">{{ privacy.banner.link }}</a></p>
+    <p>{{ privacy.banner.text }} <a href="{{ root }}privacy/">{{ privacy.banner.link }}</a></p>
     <div class="consent__buttons">
       <button class="btn btn--outline" type="button" data-consent="no">{{ privacy.banner.refuse }}</button>
       <button class="btn btn--outline" type="button" data-consent="yes">{{ privacy.banner.accept }}</button>

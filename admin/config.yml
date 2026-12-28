@@ -1,31 +1,32 @@
-# Editor for the Cicetekelo website (Decap CMS).
+# Editor for the Cicetekelo website (Sveltia CMS, files in admin/sveltia, same format as Decap CMS).
 # Claudia changes texts and photos here. Layout and code are in templates/ and assets/.
+# Sign-in: "Sign In Using Access Token" with a fine-grained GitHub token limited to this repository
+# (Contents: read and write). No login server is needed.
 backend:
   name: github
   repo: cicetekeloyouthproject/website
   branch: main
-  # Login service on the CYP Google Cloud project. Set when it is running.
-  base_url: https://REPLACE-WITH-LOGIN-SERVICE
-  auth_endpoint: auth
+  auth_methods: [token]
   commit_messages:
     update: "Website: {{collection}} {{slug}} changed by {{author-name}}"
     uploadMedia: "Website: photo {{path}} added"
 
 site_url: https://cicetekelo.org
 display_url: https://cicetekelo.org
-logo_url: /assets/seal-red.svg
-locale: it
-
-# On localhost Decap uses decap-server instead of GitHub (npx decap-server).
-local_backend: true
+logo:
+  src: /assets/seal-red.svg
 
 media_folder: media
 public_folder: /media
+# Only the site's own photos: no stock photos, no AI images.
+media_libraries:
+  stock_assets: false
+  image_creation: false
 
 collections:
   - name: pages
     label: Pagine del sito
-    description: "Apri una pagina, cambia le parole o le foto, poi premi Pubblica e Pubblica ora. Il sito si aggiorna in circa due minuti. Scrivi i testi in inglese."
+    description: "Apri una pagina, cambia le parole o le foto, poi premi Salva. Il sito si aggiorna in circa due minuti. Scrivi i testi in inglese."
     editor:
       preview: false
     files:
@@ -77,6 +78,31 @@ collections:
                   - {name: text, label: "Una frase sul centro", widget: text}
                   - {name: photo, label: "Foto", widget: image}
                   - {name: photo_alt, label: "Cosa mostra la foto", widget: string}
+          - label: "Skills Training Centre (corsi)"
+            name: skills
+            widget: object
+            fields:
+              - {name: heading, label: "Titolo", widget: string}
+              - {name: text, label: "Testo", widget: text}
+              - {name: photo, label: "Foto", widget: image}
+              - {name: photo_alt, label: "Cosa mostra la foto", widget: string}
+          - label: "Canteen"
+            name: canteens
+            widget: object
+            fields:
+              - {name: heading, label: "Titolo", widget: string}
+              - {name: text, label: "Testo", widget: text, hint: "Se scrivi un numero di pasti, usa lo stesso anche nella pagina Transparency."}
+              - label: "Foto"
+                name: photos
+                widget: list
+                min: 2
+                max: 2
+                allow_add: false
+                allow_remove: false
+                hint: "Due foto. La prima è larga, la seconda quadrata."
+                fields:
+                  - {name: photo, label: "Foto", widget: image}
+                  - {name: alt, label: "Cosa mostra la foto", widget: string}
           - label: "Imprese sociali"
             name: enterprises
             widget: object
@@ -121,11 +147,27 @@ collections:
             widget: object
             fields:
               - {name: heading, label: "Titolo", widget: string}
+              - label: "Post di Instagram"
+                name: instagram
+                widget: list
+                required: false
+                allow_add: false
+                allow_remove: false
+                allow_reorder: false
+                summary: "{{fields.date}} {{fields.alt}}"
+                hint: "Il sito aggiunge qui da solo i post nuovi di Instagram. Tocca il link per aprire il post. Se il post è del Cicetekelo Youth Project, spunta Mettere sul sito e scrivi cosa mostra la foto, senza nomi di bambini. Dopo il salvataggio la foto compare per prima in questa riga entro pochi minuti. Le bozze non spuntate spariscono dopo 60 giorni."
+                fields:
+                  - {name: id, widget: hidden}
+                  - {name: date, label: "Data del post", widget: string, readonly: true}
+                  - {name: link, label: "Link al post (tocca per aprirlo)", widget: string, readonly: true}
+                  - {name: publish, label: "Mettere sul sito", widget: boolean, default: false}
+                  - {name: alt, label: "Cosa mostra la foto (in inglese, senza nomi di bambini)", widget: string, required: false}
+                  - {name: photo, widget: hidden}
               - label: "Foto"
                 name: photos
                 widget: list
                 summary: "{{fields.alt}}"
-                hint: "Sei foto riempiono la riga sul computer."
+                hint: "Sei foto riempiono la riga sul computer. I post di Instagram messi sul sito prendono il posto delle ultime foto di questa lista."
                 fields:
                   - {name: photo, label: "Foto", widget: image}
                   - {name: alt, label: "Cosa mostra la foto", widget: string}

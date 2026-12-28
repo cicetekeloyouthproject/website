@@ -1,6 +1,7 @@
 # Builds the site from content/ and media/ and publishes it on GitHub Pages (cicetekelo.org).
 # Runs on every change to main, including the ones Claudia makes in the editor at /admin,
 # and once a day to add new Sempre News articles about the project (scripts/fetch_press.py).
+# Each run also brings new Instagram posts into the editor as drafts (scripts/fetch_instagram.py).
 name: Build and publish the website
 on:
   push:
@@ -33,6 +34,24 @@ jobs:
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add content/press.json
             git commit -m "Sempre News: new articles about Cicetekelo"
+            git pull --rebase origin main && git push origin HEAD:main
+          fi
+      - name: Instagram posts as drafts in the editor
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          GH_SECRETS_TOKEN: ${{ secrets.GH_SECRETS_TOKEN }}
+        run: |
+          if [ -n "$GH_SECRETS_TOKEN" ]; then pip install pynacl==1.5.0; fi
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            python scripts/fetch_instagram.py --refresh
+          else
+            python scripts/fetch_instagram.py
+          fi
+          git add content/home.json media/
+          if ! git diff --cached --quiet; then
+            git config user.name "cicetekelo-website-bot"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Instagram: new drafts and photos of the posts chosen in the editor"
             git pull --rebase origin main && git push origin HEAD:main
           fi
       - run: python build.py

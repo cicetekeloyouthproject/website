@@ -5,7 +5,7 @@ Photos live in media/ at full size; this script makes the smaller copies.
 Templates live in templates/ (Jinja2). Styles and fonts live in assets/.
 
 Run:  pip install -r requirements.txt && python build.py
-Then open _site/index.html, or serve it:  python -m http.server -d _site
+Then serve it and open http://localhost:8000:  python -m http.server -d _site
 """
 import hashlib
 import json
@@ -125,6 +125,12 @@ def main():
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text(html, encoding="utf-8")
         print("built", out_file)
+    # The list of pages for Google Search Console. The editor at /admin stays out of it.
+    addresses = sorted("https://cicetekelo.org/" + p.relative_to(OUT).as_posix().replace("index.html", "")
+                       for p in OUT.rglob("index.html") if "admin" not in p.parts)
+    (OUT / "sitemap.xml").write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        + "".join(f"  <url><loc>{a}</loc></url>\n" for a in addresses) + "</urlset>\n", encoding="utf-8")
 
 
 if __name__ == "__main__":
