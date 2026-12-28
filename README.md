@@ -47,4 +47,4 @@ The home page tells the path of a child in five steps; the red line beside the s
 
 ## Counting clicks from Google Ads
 
-`content/ads.json` holds the Google Ads ID (`AW-...`) and the two conversion labels: the button to give on Dai cistai and the link to info@cicetekelo.org. While the ID is empty, the site has no cookie question, no Google code and no Privacy page. With the ID, `assets/consent.js` asks the visitor and loads Google only after "Accept". Texts are in `content/privacy.json`.
+`content/ads.json` holds the Google Ads ID (`AW-...`) and the two conversion labels: the button to give on Dai cistai and the link to info@cicetekelo.org. While the ID is empty, the site has no cookie question, no Google code and no Privacy page. With the ID, `assets/consent.js` loads the Google tag on every page and asks the visitor about cookies. Until the visitor answers, the tag works without cookies and without the ad click ID (Google calls this advanced consent mode). After "Accept" it uses cookies. After "No, thank you" the site sends Google nothing more. If this changes, change the Privacy page too. Texts are in `content/privacy.json`.

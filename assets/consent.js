@@ -1,4 +1,5 @@
-// Google Ads click counting. Nothing from Google loads until the visitor accepts.
+// Google Ads click counting. Until the visitor answers, Google is contacted without cookies and without the ad click ID.
+// After "Accept" it uses cookies. After "No, thank you" the site sends Google nothing more.
 // The IDs come from content/ads.json; when they are empty, this file is not on the page.
 (function () {
   var box = document.getElementById('consent');
@@ -13,15 +14,24 @@
   window.dataLayer = window.dataLayer || [];
   function gtag() { window.dataLayer.push(arguments); }
 
-  var loaded = false;
-  function load() {
-    if (loaded) return;
+  var loaded = false;    // the Google tag is on this page
+  var cookies = false;   // the visitor accepted
+  var counting = false;  // clicks on this page go to Google
+  function load(accepted) {
+    counting = true;
+    if (accepted) cookies = true;
+    var state = accepted ? 'granted' : 'denied';
+    if (loaded) {
+      if (accepted) gtag('consent', 'update', { ad_storage: state, ad_user_data: state });
+      return;
+    }
     loaded = true;
-    // Clicks may be counted; personalised ads stay off.
+    // Personalised ads stay off, also after "Accept".
     gtag('consent', 'default', {
-      ad_storage: 'granted', ad_user_data: 'granted',
+      ad_storage: state, ad_user_data: state,
       ad_personalization: 'denied', analytics_storage: 'denied'
     });
+    gtag('set', 'ads_data_redaction', true); // without cookies, leave out the ad click ID
     gtag('js', new Date());
     gtag('config', id);
     var s = document.createElement('script');
@@ -45,11 +55,11 @@
   function hide() { box.hidden = true; if (opener) { opener.focus(); opener = null; } }
 
   box.querySelector('[data-consent="yes"]').addEventListener('click', function () {
-    save('yes'); load(); hide();
+    save('yes'); load(true); hide();
   });
   box.querySelector('[data-consent="no"]').addEventListener('click', function () {
-    save('no'); clearCookies(); hide();
-    if (loaded) location.reload(); // removes the Google tag from the open page
+    save('no'); counting = false; clearCookies(); hide();
+    if (cookies) location.reload(); // removes the Google tag, which could write its cookies again
   });
   document.querySelectorAll('[data-consent-open]').forEach(function (b) {
     b.addEventListener('click', function () {
@@ -59,7 +69,7 @@
 
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[href]');
-    if (!a || !loaded) return;
+    if (!a || !counting) return;
     var give = a.href === box.dataset.donateUrl;
     var mail = a.getAttribute('href') === 'mailto:' + box.dataset.email;
     if (!give && !mail) return;
@@ -76,6 +86,6 @@
   });
 
   var answer = saved();
-  if (answer === 'yes') load();
-  else if (answer !== 'no') show();
+  if (answer === 'yes') load(true);
+  else if (answer !== 'no') { load(false); show(); }
 })();
