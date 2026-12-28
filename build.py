@@ -5,7 +5,7 @@ Photos live in media/ at full size; this script makes the smaller copies.
 Templates live in templates/ (Jinja2). Styles and fonts live in assets/.
 
 Run:  pip install -r requirements.txt && python build.py
-Then open _site/index.html, or serve it:  python -m http.server -d _site
+Then serve it and open http://localhost:8000:  python -m http.server -d _site
 """
 import hashlib
 import json
