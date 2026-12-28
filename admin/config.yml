@@ -213,8 +213,14 @@ collections:
               - {name: text, label: "Testo", widget: text}
               - {name: link, label: "Link", widget: string}
               - {name: link_text, label: "Parole del link", widget: string}
-          - label: "Aziende e fondazioni"
+          - label: "Partner di progetto"
             name: partners
+            widget: object
+            fields:
+              - {name: heading, label: "Titolo", widget: string}
+              - {name: text, label: "Testo", widget: text}
+          - label: "Aziende"
+            name: companies
             widget: object
             fields:
               - {name: heading, label: "Titolo", widget: string}

@@ -44,17 +44,24 @@
     {% endif %}
   </section>
 
-  <section class="way" aria-labelledby="vol-h">
-    <h2 id="vol-h">{{ page.volunteer.heading }}</h2>
-    <p>{{ page.volunteer.text }}</p>
-    <a class="btn btn--outline" href="{{ page.volunteer.link }}">{{ page.volunteer.link_text }}</a>
-  </section>
-
-  <section class="way" aria-labelledby="partners-h">
+  <section class="way" id="partners" aria-labelledby="partners-h">
     <h2 id="partners-h">{{ page.partners.heading }}</h2>
     <p>{{ page.partners.text }}</p>
     {% if site.email %}<a class="btn btn--outline" href="mailto:{{ site.email }}">Write to {{ site.email }}</a>
     {% else %}<a class="btn btn--outline" href="{{ site.facebook }}">Write to us on Facebook</a>{% endif %}
+  </section>
+
+  <section class="way" id="companies" aria-labelledby="companies-h">
+    <h2 id="companies-h">{{ page.companies.heading }}</h2>
+    <p>{{ page.companies.text }}</p>
+    {% if site.email %}<a class="btn btn--outline" href="mailto:{{ site.email }}">Write to {{ site.email }}</a>
+    {% else %}<a class="btn btn--outline" href="{{ site.facebook }}">Write to us on Facebook</a>{% endif %}
+  </section>
+
+  <section class="way way--wide" aria-labelledby="vol-h">
+    <h2 id="vol-h">{{ page.volunteer.heading }}</h2>
+    <p>{{ page.volunteer.text }}</p>
+    <a class="btn btn--outline" href="{{ page.volunteer.link }}">{{ page.volunteer.link_text }}</a>
   </section>
 </div>
 {% endblock %}
