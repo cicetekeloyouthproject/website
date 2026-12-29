@@ -111,6 +111,18 @@ collections:
               - {name: text, label: "Testo", widget: text}
               - {name: photo, label: "Foto", widget: image}
               - {name: photo_alt, label: "Cosa mostra la foto", widget: string}
+              - label: "Altre due foto"
+                label_singular: "foto"
+                name: more_photos
+                widget: list
+                min: 2
+                max: 2
+                allow_add: false
+                allow_remove: false
+                hint: "Si vedono quadrate, una accanto all'altra, sotto la foto grande."
+                fields:
+                  - {name: photo, label: "Foto", widget: image}
+                  - {name: alt, label: "Cosa mostra la foto", widget: string}
               - {name: link, label: "Link al sito di Gigibontà (facoltativo)", widget: string, required: false, hint: "Per esempio https://gigibonta.cicetekelo.org quando sarà attivo."}
               - {name: link_text, label: "Parole del pulsante", widget: string, required: false, hint: "Se resta vuoto: Visit Gigibontà"}
               - label: "Contatti (Gigibontà e farm)"
