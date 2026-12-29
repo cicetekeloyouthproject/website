@@ -79,7 +79,15 @@
 {% endif %}
 
 <section class="split" id="enterprises" aria-labelledby="ent-h">
+  {% if page.enterprises.more_photos %}
+  <div class="split__photos">
+    {{ img(page.enterprises.photo, page.enterprises.photo_alt, "(min-width: 900px) 50vw, 100vw") }}
+    {% for p in page.enterprises.more_photos %}{{ img(p.photo, p.alt, "(min-width: 900px) 25vw, 50vw") }}
+    {% endfor %}
+  </div>
+  {% else %}
   {{ img(page.enterprises.photo, page.enterprises.photo_alt, "(min-width: 900px) 50vw, 100vw", "split__photo") }}
+  {% endif %}
   <div class="split__body">
     <h2 id="ent-h">{{ page.enterprises.heading }}</h2>
     <p>{{ page.enterprises.text }}</p>
