@@ -123,8 +123,10 @@ collections:
                 fields:
                   - {name: photo, label: "Foto", widget: image}
                   - {name: alt, label: "Cosa mostra la foto", widget: string}
-              - {name: link, label: "Link al sito di Gigibontà (facoltativo)", widget: string, required: false, hint: "Per esempio https://gigibonta.cicetekelo.org quando sarà attivo."}
-              - {name: link_text, label: "Parole del pulsante", widget: string, required: false, hint: "Se resta vuoto: Visit Gigibontà"}
+              - {name: link, label: "Link al negozio di Gigibontà", widget: string, required: false, hint: "https://gigibonta.cicetekelo.org/ Se resta vuoto, il pulsante non si vede."}
+              - {name: link_text, label: "Parole del pulsante del negozio", widget: string, required: false, hint: "Se resta vuoto: Order from Gigibontà"}
+              - {name: instagram, label: "Link all'Instagram di Gigibontà", widget: string, required: false, hint: "Se resta vuoto, il pulsante non si vede."}
+              - {name: instagram_text, label: "Parole del pulsante di Instagram", widget: string, required: false, hint: "Se resta vuoto: Gigibontà on Instagram"}
               - label: "Contatti (Gigibontà e farm)"
                 label_singular: "contatto"
                 name: contacts
